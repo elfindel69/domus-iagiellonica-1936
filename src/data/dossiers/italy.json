@@ -1,0 +1,241 @@
+{
+ "eyebrow": "Europe · 1 January 1936",
+ "title": "Italian Empire",
+ "motto": "Ordine, Disciplina, Impero",
+ "flag": {
+  "src": "assets/italy/fascism.webp",
+  "alt": "Golden fasces on a white lozenge, with alternating green and red corners",
+  "caption": "State flag of the Italian Empire"
+ },
+ "opening": [
+  {
+   "src": "assets/italy/fascism-portrait.webp",
+   "name": "Benito Mussolini",
+   "role": "In power since 1922"
+  }
+ ],
+ "facts": [
+  [
+   "Capital",
+   "Rome"
+  ],
+  [
+   "Country tag",
+   "ITA"
+  ],
+  [
+   "Government",
+   "Fascist one-party state"
+  ],
+  [
+   "Leader",
+   "Benito Mussolini"
+  ],
+  [
+   "Ruling party",
+   "Partito Nazionale Fascista (PNF)"
+  ],
+  [
+   "Motto",
+   "Ordine, Disciplina, Impero (Order, Discipline, Empire)"
+  ],
+  [
+   "Anthem",
+   "Inno dello Stato (Hymn of the State)"
+  ]
+ ],
+ "sections": [
+  {
+   "id": "ita-politics",
+   "title": "Political paths",
+   "blocks": [
+    {
+     "t": "profile",
+     "portrait": "assets/italy/fascism-portrait.webp",
+     "flag": "assets/italy/fascism.webp",
+     "flagAlt": "Golden fasces on a white lozenge, with alternating green and red corners",
+     "eyebrow": "Fascist · 1936 start",
+     "name": "Benito Mussolini",
+     "lines": [
+      "Italian Empire",
+      "PNF · Partito Nazionale Fascista"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/italy/neutrality-portrait.webp",
+     "flag": "assets/italy/neutrality.webp",
+     "flagAlt": "White lozenge with alternating green and red corners",
+     "eyebrow": "Non-aligned",
+     "name": "Pietro Badoglio",
+     "lines": [
+      "State of Italy",
+      "CMG · Consiglio Militare di Governo"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/italy/communism-portrait.webp",
+     "flag": "assets/italy/communism.webp",
+     "flagAlt": "Italian tricolour with a red star inside a cogwheel framed by leaves",
+     "eyebrow": "Communist",
+     "name": "Palmiro Togliatti",
+     "lines": [
+      "Italian Union",
+      "PCI · Partito Comunista Italiano"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/italy/democratic-portrait.webp",
+     "flag": "assets/italy/democratic.webp",
+     "flagAlt": "Plain vertical green, white and red tricolour",
+     "eyebrow": "Democratic",
+     "name": "Alcide De Gasperi",
+     "lines": [
+      "Italian Republic",
+      "PPI · Partito Popolare Italiano"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": null,
+     "flag": "assets/italy/monarchist.webp",
+     "flagAlt": "Italian tricolour bearing the crowned Savoy shield with a white cross",
+     "eyebrow": "Monarchist",
+     "name": "Umberto II (in exile)",
+     "lines": [
+      "Kingdom of Italy",
+      "Casa di Savoia"
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Badoglio governs through a military council. Togliatti builds his government around unions and workers’ organisations. De Gasperi restores parliamentary government under the First Republic’s plain tricolour. Umberto II of Savoy, the monarchist pretender living in exile in France, returns if a constituent assembly offers him the crown, establishing the first Savoy monarchy in unified Italy."
+    }
+   ]
+  },
+  {
+   "id": "ita-chronology",
+   "title": "Historical chronology",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Period",
+       "Development"
+      ],
+      [
+       "1805–1835 · Napoleon I",
+       "Crowned Emperor of the Italians on 1 January 1805, after unification. The Codex Napoleonicus of 1807 establishes common civil and commercial law."
+      ],
+      [
+       "1835–1860 · Napoleon II",
+       "Forges an alliance with France and Poland–Lithuania."
+      ],
+      [
+       "1860–1885 · Napoleon III",
+       "Industrialisation accelerates, expanding the influence of manufacturing towns and provincial councils."
+      ],
+      [
+       "1885–1900 · Napoleon IV",
+       "Republican opposition grows. The Revolution of 1900 overthrows the Napoleonic dynasty, and the House of Savoy leaves for France."
+      ],
+      [
+       "1900–1922 · First Italian Republic",
+       "The republic adopts the plain vertical tricolour. Italy joins the Entente in 1915 under Luzzatti and finishes the war on the winning side under Boselli. Demobilisation and disputes over the peace settlement deepen divisions under Giolitti."
+      ],
+      [
+       "1922–1936 · Mussolini’s regime",
+       "The March on Rome brings Mussolini to power in 1922. He dismantles parliamentary government. The regime revives the imperial-era lozenge and places the fasces at its centre."
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Presidents of the First Republic"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "President",
+       "Term"
+      ],
+      [
+       "Giuseppe Saracco",
+       "1 September 1901 – 12 March 1905"
+      ],
+      [
+       "Tommaso Tittoni",
+       "12 March 1905 – 31 March 1910"
+      ],
+      [
+       "Luigi Luzzatti",
+       "31 March 1910 – 18 June 1916"
+      ],
+      [
+       "Paolo Boselli",
+       "18 June 1916 – 15 June 1920"
+      ],
+      [
+       "Giovanni Giolitti",
+       "15 June 1920 – October 1922"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ita-territory",
+   "title": "Territorial inheritance",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "By 1920, Italy holds Trentino, Alto Adige, the Adriatic littoral and Istria, along with Libya, the Dodecanese, Eritrea and Italian Somaliland. Malta has passed to Britain, and Dalmatia is Croatian."
+    }
+   ]
+  },
+  {
+   "id": "ita-setup",
+   "title": "HOI4 starting setup",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Area",
+       "1 January 1936"
+      ],
+      [
+       "Politics",
+       "Fascist ruling party. Starting support is 73% fascist, 20% democratic, 5% non-aligned and 2% communist. Elections are disabled."
+      ],
+      [
+       "Readiness",
+       "Four research slots, 60% stability, 70% war support and 200 convoys. Limited Conscription, Limited Exports and Partial Economic Mobilisation."
+      ],
+      [
+       "Diplomacy",
+       "The opening script declares war on Ethiopia with annexation as the war goal and guarantees Albania."
+      ],
+      [
+       "Army · No Step Back",
+       "46 starting formations. The roster includes 17 infantry divisions, five Alpine divisions, seven Blackshirt formations, three fast divisions, two cavalry regiments and 12 colonial or irregular formations."
+      ],
+      [
+       "Air force · By Blood Alone",
+       "708 aircraft assigned to seven air bases in Italy, Libya and Eritrea, including 300 CR.32 fighters."
+      ],
+      [
+       "Navy · Man the Guns",
+       "154 deployed ships: two battleships, eight heavy cruisers, 11 light cruisers, 82 destroyers and 51 submarines. Caio Duilio is the pride of the fleet."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "intro": "Italy enters 1936 under Benito Mussolini. His regime claims the legacy of Napoleonic unification while concentrating power in the party-state. It retains the Codex Napoleonicus and much of the civil administration, subordinates provincial government to Rome, and replaces independent labour organisations with state-supervised corporations. Its foreign ambitions centre on the Adriatic and Mediterranean, with British control of Malta and Croatian control of Dalmatia prominent among its grievances over the postwar settlement."
+}

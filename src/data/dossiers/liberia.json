@@ -1,0 +1,24 @@
+{
+ "short": true,
+ "intro": "Liberia is a republic under Polish–Lithuanian protection since the 1935 Treaty of Monrovia.",
+ "sections": [
+  {
+   "id": "monrovia",
+   "title": "Treaty of Monrovia",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Between 1930 and 1934, Liberia faced an international forced-labour inquiry and a dispute over its Firestone-backed debt. President Edwin Barclay sought a Commonwealth guarantee while negotiations over League of Nations assistance stalled."
+    },
+    {
+     "t": "p",
+     "text": "Under the 1935 Treaty of Monrovia, the Commonwealth guarantees Liberia’s refinanced loan and assumes responsibility for external defence. Liberia grants limited port access, consults Warsaw on defence treaties and accepts independent reporting on labour reforms. The Federal Kingdom of America backs the settlement after Barclay preserves Firestone’s commercial concession."
+    },
+    {
+     "t": "p",
+     "text": "Liberia retains its presidency, legislature, courts and flag. Edwin Barclay governs from Monrovia in January 1936."
+    }
+   ]
+  }
+ ]
+}

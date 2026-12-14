@@ -1,0 +1,24 @@
+{
+ "short": true,
+ "intro": "Madagascar is a Polish–Lithuanian Crown Colony, annexed in 1896 after the wars against the Merina kingdom.",
+ "sections": [
+  {
+   "id": "origins",
+   "title": "Origins and administration",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The Commonwealth fought a series of wars against the Merina kingdom between 1883 and 1896. They ended with the annexation of Madagascar as a Crown Colony in 1896, and Queen Ranavalona III was deposed in 1897."
+    },
+    {
+     "t": "p",
+     "text": "The Menalamba resistance continued after annexation. Warsaw recognised French control of the Comoros and Mayotte, and merchants based in Réunion kept access to Malagasy ports."
+    },
+    {
+     "t": "p",
+     "text": "On 1 January 1936, Maria Helena Ogińska-Radziwiłł heads the Crown Colony from Antananarivo under King Jan V. Malagasy municipal delegates link talks on expanding the Antsiranana naval station to a share of customs revenue and an end to compulsory labour on public works."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "eyebrow": "Europe · 1 January 1936",
+ "title": "Kingdom of France",
+ "native": [
+  {
+   "text": "Royaume de France",
+   "lang": "fr"
+  }
+ ],
+ "flag": {
+  "src": "assets/france/royal.webp",
+  "alt": "French tricolour bearing the crowned royal arms",
+  "caption": "National flag of the Kingdom of France"
+ },
+ "opening": [
+  {
+   "src": "assets/france/jean-iii.webp",
+   "name": "Jean III d’Orléans",
+   "role": "King since 1926"
+  },
+  {
+   "src": "assets/france/lebrun.webp",
+   "name": "Albert Lebrun",
+   "role": "Prime minister since 1932"
+  }
+ ],
+ "facts": [
+  [
+   "Capital",
+   "Paris"
+  ],
+  [
+   "Government",
+   "Parliamentary constitutional monarchy"
+  ],
+  [
+   "Head of state",
+   "Jean III d’Orléans"
+  ],
+  [
+   "Head of government",
+   "Albert Lebrun"
+  ],
+  [
+   "Legislature",
+   "National Assembly (Assemblée nationale) and Senate (Sénat)"
+  ],
+  [
+   "Currency",
+   "French franc (FRF)"
+  ],
+  [
+   "Motto",
+   "Dieu, Patrie, Roi (God, Fatherland, King)"
+  ],
+  [
+   "National anthem",
+   "La Parisienne"
+  ]
+ ],
+ "anthem": {
+  "fact": "National anthem",
+  "src": "assets/france/la-parisienne.ogg",
+  "credit": "Lefébure-Wély arrangement, published in 1851"
+ },
+ "sections": [
+  {
+   "id": "fr-symbols",
+   "title": "National symbols",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The national flag is a vertical blue, white and red tricolour bearing the crowned royal arms at its centre. Three gold fleurs-de-lis fill the blue shield, which is encircled by the collars of the Orders of the Holy Spirit and Saint Louis. La Parisienne pairs Casimir Delavigne’s words with a melody arranged by Daniel-François-Esprit Auber. Its celebration of the tricolour connects the restored kingdom to the first Orléans monarchy."
+    }
+   ]
+  },
+  {
+   "id": "fr-restoration",
+   "title": "From revolution to restoration",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The first Orléans monarchy"
+    },
+    {
+     "t": "p",
+     "text": "The Revolution of 1789 led to the overthrow of Louis XVI and the proclamation of the Republic in 1792. The Directory fell amid domestic unrest, and Louis XVIII was crowned in 1802. After his deposition in 1820, the Assembly chose Louis-Philippe d’Orléans over Charles of France. Louis-Philippe was crowned at Notre-Dame on 1 October 1821. The failed republican rising of 1831 and the government’s conservative turn strained the monarchy’s relationship with its parliamentary and republican opponents."
+    },
+    {
+     "t": "h",
+     "text": "The Republic, the Empire and the restored Crown"
+    },
+    {
+     "t": "p",
+     "text": "The Assembly deposed Louis-Philippe in February 1848. Louis-Napoléon Bonaparte became president and seized imperial power in 1852. The Franco-German War brought down the Empire in 1870. Philippe VII took the restored Orléans throne in 1871, with Adolphe Thiers as prime minister. Philippe VIII succeeded him in 1894, and Jean III followed in 1926."
+    },
+    {
+     "t": "p",
+     "text": "France fought in the Great War among the Entente Monarchies with Britain, Poland–Lithuania, Russia, Italy and later the Federal Kingdom of America, against Germany, Austria-Hungary, the Ottoman Empire and Bulgaria. The Rethondes armistice of 15 March 1918 ended the fighting in the west, and the 1919 Treaty of Versailles returned Alsace-Lorraine to France. The Depression sharpened political competition after 1929. By 1936 Lebrun governs alongside a Crown that has presided over more than six decades of parliamentary life since the restoration."
+    },
+    {
+     "t": "h",
+     "text": "France and its overseas possessions"
+    },
+    {
+     "t": "p",
+     "text": "Metropolitan France includes Corsica, Savoy and the restored provinces of Alsace-Lorraine. Its overseas holdings range from Algeria and Tunisia to West and Equatorial Africa, French Somaliland and the Indian Ocean islands. France also administers possessions in the Levant, India, Indochina and Guangzhouwan, as well as territories in the Caribbean, French Guiana and the Pacific. Algiers, Brazzaville and Hanoi are major centres of colonial administration."
+    },
+    {
+     "t": "h",
+     "text": "Foreign relations and economic pressures"
+    },
+    {
+     "t": "p",
+     "text": "The country profile gives France a central role in the League of Kings. The opening game script places France, Poland–Lithuania, Russia and Romania in the Entente, with French guarantees for Czechoslovakia, Yugoslavia and Romania. The kingdom’s continental defence and overseas commitments compete for resources. The opening game settings model industrial inefficiency and political violence alongside full employment."
+    },
+    {
+     "t": "h",
+     "text": "Restored Orléans succession"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Sovereign",
+       "Reign"
+      ],
+      [
+       "Philippe VII",
+       "1871–1894"
+      ],
+      [
+       "Philippe VIII",
+       "1894–1926"
+      ],
+      [
+       "Jean III",
+       "1926–present"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-campaign-paths",
+   "title": "Political roster and campaign paths",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "France opens as the Kingdom of France under Jean III, with the Parti royaliste français in the monarchist slot and Albert Lebrun serving as prime minister. The other four slots describe possible campaign outcomes."
+    },
+    {
+     "t": "h",
+     "text": "French Republic under Albert Lebrun"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/france/lebrun.webp",
+     "flag": "assets/france/republican.webp",
+     "flagAlt": "Plain French tricolour",
+     "eyebrow": "Democratic  •  Alliance démocratique",
+     "name": "Albert Lebrun",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "The sitting prime minister represents the democratic slot. A republican outcome would require a constitutional break with the Crown. Its flag is the plain tricolour."
+    },
+    {
+     "t": "h",
+     "text": "French Commune under Maurice Thorez"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/france/thorez.webp",
+     "flag": "assets/france/commune.webp",
+     "flagAlt": "Tricolour with a gold-edged red star",
+     "eyebrow": "Communist  •  Parti communiste français",
+     "name": "Maurice Thorez",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "A communist government under Thorez would proclaim the French Commune. Its tricolour carries a gold-edged red star."
+    },
+    {
+     "t": "h",
+     "text": "Nation Française under Jacques Doriot"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/france/doriot.webp",
+     "flag": "assets/france/fascist.webp",
+     "flagAlt": "Tricolour with a francisque and seven gold stars",
+     "eyebrow": "Fascist  •  Parti national français",
+     "name": "Jacques Doriot",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "Doriot represents the fascist path. The Nation Française uses a tricolour with a blue-and-red francisque and seven gold stars."
+    },
+    {
+     "t": "h",
+     "text": "France under François de La Rocque"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/france/la-rocque.webp",
+     "flag": "assets/france/non-aligned.webp",
+     "flagAlt": "Tricolour with a Gallic rooster and gold oak wreath",
+     "eyebrow": "Non-aligned  •  Croix-de-Feu",
+     "name": "François de La Rocque",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "La Rocque represents the non-aligned slot. Its tricolour bears a navy Gallic rooster and a gold oak wreath. The final position of the Crown is open."
+    }
+   ]
+  },
+  {
+   "id": "fr-armed-forces",
+   "title": "Armed forces and opening setup",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Opening orders of battle"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Service",
+       "Strength",
+       "Composition"
+      ],
+      [
+       "Army",
+       "73 land formations",
+       "19 infantry, 7 motorised infantry, 4 Alpine infantry and 6 cavalry divisions, 1 light mechanised division, 5 tank brigades, 9 colonial divisions and 22 colonial brigades."
+      ],
+      [
+       "Air forces",
+       "700 aircraft",
+       "432 fighters (D.500, D.510 and NiD 62), 244 bombers (Amiot 143 and F.222) and 24 Latécoère 296 naval aircraft."
+      ],
+      [
+       "Navy",
+       "135 warships",
+       "5 battleships, 1 carrier, 7 heavy cruisers, 7 light cruisers, 52 destroyers and 63 submarines."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "The totals count units present at the start in the No Step Back, By Blood Alone and Man the Guns setups. The carrier Béarn is with the western fleet at Brest. Dunkerque and Richelieu appear in the construction queue."
+    },
+    {
+     "t": "h",
+     "text": "Fleet stations"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Command",
+       "Principal station",
+       "Ships"
+      ],
+      [
+       "Amiral Nord",
+       "Dunkerque",
+       "6"
+      ],
+      [
+       "Amiral Ouest",
+       "Brest",
+       "25"
+      ],
+      [
+       "Amiral Sud",
+       "Toulon",
+       "39"
+      ],
+      [
+       "Amiral Afrique",
+       "Oran",
+       "63"
+      ],
+      [
+       "Flotte d’Extrême Orient",
+       "Saigon",
+       "2"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Starting political settings"
+    },
+    {
+     "t": "p",
+     "text": "The country history sets the monarchist slot as ruling and enables elections on a 48-month cycle, with 1 May 1932 recorded as the last election. Scripted support is 52% monarchist, 29% democratic, 15% communist, 3% non-aligned and 1% fascist. The percentages describe game support. The sources give no matching parliamentary seat totals."
+    }
+   ]
+  }
+ ],
+ "intro": "France is a parliamentary constitutional monarchy under King Jean III of Orléans. Albert Lebrun heads the government from Paris. Restored after the fall of the French Empire in 1870–71, the monarchy governs through a cabinet and a bicameral legislature. In 1936 the kingdom is a continental military power with overseas commitments across Africa, Asia and the Pacific."
+}

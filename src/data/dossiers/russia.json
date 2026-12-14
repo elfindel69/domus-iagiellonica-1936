@@ -1,0 +1,367 @@
+{
+ "eyebrow": "Europe & Asia · 1 January 1936",
+ "title": "Russian Empire",
+ "native": [
+  {
+   "text": "Россійская Имперія",
+   "lang": "ru"
+  }
+ ],
+ "flag": {
+  "src": "assets/russia/imperial.webp",
+  "alt": "Russian tricolour with a gold canton bearing the black imperial eagle",
+  "caption": "Imperial flag of the Russian Empire"
+ },
+ "opening": [
+  {
+   "src": "assets/russia/michael-ii.webp",
+   "name": "Michael II Romanov",
+   "role": "Tsar, crowned in 1926"
+  },
+  {
+   "src": "assets/russia/wrangel.webp",
+   "name": "Pyotr Wrangel",
+   "role": "Prime minister on 1 January 1936"
+  }
+ ],
+ "facts": [
+  [
+   "Capital",
+   "Moscow"
+  ],
+  [
+   "Government",
+   "Federal parliamentary constitutional monarchy"
+  ],
+  [
+   "Head of state",
+   "Michael II"
+  ],
+  [
+   "Head of government",
+   "Pyotr Wrangel"
+  ],
+  [
+   "Legislature",
+   "State Duma and Federal Council"
+  ],
+  [
+   "Currency",
+   "Russian ruble (₽)"
+  ],
+  [
+   "Motto",
+   "Съ нами Богъ! (God Is with Us!)"
+  ],
+  [
+   "Anthem",
+   "Боже, Царя храни! (God Save the Tsar!)"
+  ]
+ ],
+ "anthem": {
+  "fact": "Anthem",
+  "src": "assets/russia/god-save-the-tsar.ogg"
+ },
+ "sections": [
+  {
+   "id": "ru-restoration",
+   "title": "Revolution, civil war and restoration",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The Entente and the revolutions of 1917"
+    },
+    {
+     "t": "p",
+     "text": "Russia entered the Great War alongside France, Britain and Poland–Lithuania. Military exhaustion, inflation and food shortages brought down Nicholas II in March 1917. His brother Michael deferred accession until a representative assembly could settle the form of government. The imperial family reached Britain through Murmansk in May. Michael escaped separately through Finland and Sweden, lived briefly in France and then joined the family in Britain."
+    },
+    {
+     "t": "p",
+     "text": "The Bolsheviks overthrew the Provisional Government in October. Their Treaty of Smolensk took Russia out of the war in early 1918 and surrendered control of extensive western territories. Anti-Bolshevik governments and armies formed from the Don and Kuban to Siberia. Their early offensives faltered amid rival commands, disputes over peasant land and national independence, and the Red Army’s command of the central rail network."
+    },
+    {
+     "t": "h",
+     "text": "The White coalition and Operation Renaissance"
+    },
+    {
+     "t": "p",
+     "text": "By 1920 the Whites retained three bases: Wrangel’s Crimea, the northern ports of Murmansk and Arkhangelsk, and the Vladivostok area. These footholds gave White leaders time to bargain with constitutional democrats, agrarians and moderate socialists. The Paris talks of December 1921 led to the London Charter of March 1922, which committed the coalition to a written constitution, elected assembly, protection of peasant landholding and recognition of the states that had left Russia."
+    },
+    {
+     "t": "p",
+     "text": "Entente support the renewed offensive with credit, arms, transport and access to ports and railways. Poland–Lithuania helped organise Russian formations and arms, training and rail access. Britain supported the northern and Crimean bases, France furnished artillery, aircraft and credit, and the Federal Kingdom of America food, vehicles and medical aid. Ukraine provided transit and secured the southwestern flank."
+    },
+    {
+     "t": "p",
+     "text": "Operation Renaissance opened in summer 1922. The White advance along the Volga linked the southern and eastern fronts in 1923 and made Samara the provisional political capital. With the Red leadership divided and military supplies deteriorating, Moscow fell in spring 1924 and Petrograd in autumn. The Armistice of Kazan ended conventional operations in September 1925. It dissolved the Red Army, offered conditional amnesty and called for elections to a constituent Duma."
+    },
+    {
+     "t": "h",
+     "text": "The return of the Romanovs"
+    },
+    {
+     "t": "p",
+     "text": "Nicholas II died in British exile in 1922. Michael returned to Russia in late 1925, and the Great Constituent Duma confirmed the monarchy within a parliamentary and federal framework in 1926. He was crowned that year. The Duma completed its work in 1930, when the Constitution entered into force and Nicholas II was reinterred in Saint Petersburg."
+    }
+   ]
+  },
+  {
+   "id": "ru-government",
+   "title": "Government, territory and economy",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The Crown and Parliament"
+    },
+    {
+     "t": "p",
+     "text": "The 1930 Constitution limits the emperor’s reserve powers and makes the government responsible to the elected State Duma. The Federal Council gives the regions and historic territories a voice in national legislation. The settlement protects civil liberties and legal political parties, confirms agrarian reform and places the armed forces under civilian control. Wrangel’s cabinet governs under this arrangement. Anton Denikin preceded him in the postwar leadership register and is listed as minister of war in the country profile."
+    },
+    {
+     "t": "p",
+     "text": "The restored Crown draws support from traditionalists and constitutional monarchists. The Kadets have a reformist and parliamentary tradition, while agrarian and socialist currents continue to contest land, labour and regional policy. The Russian Orthodox Church has renewed public influence within a settlement that guarantees religious liberty."
+    },
+    {
+     "t": "h",
+     "text": "Territory and foreign relations"
+    },
+    {
+     "t": "p",
+     "text": "The empire covers the Russian heartland, Crimea, the Volga and Urals, Siberia, the Arctic coast and the Pacific seaboard. The country profile and map also place the Transcaucasus and extensive Central Asian territories within Russia. Regional autonomy remains a practical issue where Moscow’s administrative priorities meet distinct languages, institutions and landholding arrangements."
+    },
+    {
+     "t": "p",
+     "text": "Finland, Ukraine and the United Baltic Duchy remained independent under the postwar settlement. Moscow accepted Poland–Lithuania’s frontiers and returned to great-power diplomacy with longstanding ties to Warsaw, Paris and London. The civil-war dossier leaves some Caucasian arrangements to later treaties. The 1936 map places Georgia, Armenia and Azerbaijan in Russia, and their individual constitutional status awaits a fuller territorial register."
+    },
+    {
+     "t": "h",
+     "text": "Land and industrial reconstruction"
+    },
+    {
+     "t": "p",
+     "text": "The London Charter and the Constitution protected peasant landholdings, making the agrarian settlement a foundation of the restored government. Rail reconstruction helped reconnect producing districts and city markets after the war. The country profile identifies the Tomsk–Novosibirsk–Irkutsk corridor as a focus for railway, energy and military-industrial modernisation. Moscow’s economic challenge is to sustain that investment across long distances while meeting the needs of agricultural regions and frontier garrisons."
+    },
+    {
+     "t": "h",
+     "text": "Leadership register"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Period",
+       "Head of state"
+      ],
+      [
+       "1894–1917",
+       "Nicholas II"
+      ],
+      [
+       "1917–1926",
+       "Interim governments"
+      ],
+      [
+       "1926–present",
+       "Michael II"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ru-armed-forces",
+   "title": "Armed Forces and Opening Setup",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The armed forces inherited a continental deployment from the civil war. Rifle divisions form the bulk of the army, with frontier formations, cavalry and mechanised corps supporting operations across several theatres. Northern and Baltic ports, the Black Sea and the Pacific each have a fleet command. Submarines account for most of the commissioned ships represented in the opening files."
+    },
+    {
+     "t": "h",
+     "text": "Opening orders of battle"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Service",
+       "Starting strength",
+       "Composition"
+      ],
+      [
+       "Army",
+       "95 land formations",
+       "52 rifle, 13 frontier, 11 mountain, 10 cavalry, 8 mechanised corps and 1 motor rifle formation"
+      ],
+      [
+       "Air forces",
+       "616 aircraft",
+       "376 I-15 fighters, 168 DB-3 and 72 TB-3 bombers"
+      ],
+      [
+       "Navy",
+       "85 warships",
+       "3 battleships, 5 light cruisers, 18 destroyers and 59 submarines"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "The land, air and naval figures follow the No Step Back, By Blood Alone and Man the Guns orders of battle respectively. They count formations, deployed aircraft and ships present at the start. Production queues are additional."
+    },
+    {
+     "t": "h",
+     "text": "Fleet stations"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Fleet",
+       "Principal station",
+       "Ships"
+      ],
+      [
+       "Northern",
+       "Murmansk",
+       "12"
+      ],
+      [
+       "Baltic",
+       "Saint Petersburg",
+       "38"
+      ],
+      [
+       "Black Sea",
+       "Sevastopol",
+       "18"
+      ],
+      [
+       "Pacific",
+       "Vladivostok",
+       "17"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Starting political settings"
+    },
+    {
+     "t": "p",
+     "text": "The game opens with the House of Romanov in the ruling monarchist slot. Elections are enabled on a 48-month cycle, with 1 July 1933 recorded as the last election. Scripted support is 58% monarchist, 20% non-aligned, 10% democratic, 10% communist and 2% fascist. These figures are game values. The lore sources give no corresponding Duma seat totals."
+    }
+   ]
+  },
+  {
+   "id": "ru-constitutional-paths",
+   "title": "Political Paths within the Constitutional Order",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Michael II and Wrangel hold office on 1 January 1936. The paths below describe possible campaign developments."
+    },
+    {
+     "t": "h",
+     "text": "Russian Empire under Michael II"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/russia/michael-ii.webp",
+     "flag": "assets/russia/imperial.webp",
+     "flagAlt": "Flag for the imperial path",
+     "eyebrow": "Monarchist · House of Romanov",
+     "name": "Michael II Romanov",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "The House of Romanov path continues under the opening imperial flag. Its central question is how Michael exercises the Crown’s reserve powers within the 1930 Constitution. A stronger royal role would require a settlement with the cabinet, Duma and Federal Council."
+    },
+    {
+     "t": "h",
+     "text": "Russian Federation under Alexander Kerensky"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/russia/kerensky.webp",
+     "flag": "assets/russia/democratic.webp",
+     "flagAlt": "Flag for the democratic path",
+     "eyebrow": "Democratic  •  Trudoviks (Labour Group)",
+     "name": "Alexander Kerensky",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "Kerensky returns to the centre of politics through a Trudovik bid for government. The proposed federal programme would give the Duma greater authority and put regional powers on a clearer legal footing. The name Russian Federation leaves the Crown’s final status open for the focus tree."
+    },
+    {
+     "t": "h",
+     "text": "Russia under Anton Denikin"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/russia/denikin.webp",
+     "flag": "assets/russia/non-aligned.webp",
+     "flagAlt": "Flag for the non-aligned path",
+     "eyebrow": "Non-aligned  •  Kadets (Constitutional Democratic Party)",
+     "name": "Anton Denikin",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "Denikin’s proposed path brings a former White commander back to the head of government with Kadet parliamentary backing. The flag uses a red-edged navy saltire and a golden eagle."
+    },
+    {
+     "t": "h",
+     "text": "The constitutional question"
+    },
+    {
+     "t": "p",
+     "text": "The three paths offer different answers to a question left by the restoration: how much initiative should rest with the emperor, the elected Duma or the cabinet?"
+    }
+   ]
+  },
+  {
+   "id": "ru-nationalist-and-communist-paths",
+   "title": "Nationalist and Communist Paths",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Russian National State under Konstantin Rodzaevsky"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/russia/rodzaevsky.webp",
+     "flag": "assets/russia/nationalist.webp",
+     "flagAlt": "Flag for the nationalist path",
+     "eyebrow": "Nationalist  •  RFP (Russian Fascist Party)",
+     "name": "Konstantin Rodzaevsky",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "A fascist takeover under Rodzaevsky would replace parliamentary competition with an authoritarian national state. Its black–gold–white tricolour retains the crowned imperial eagle. The draft leaves the personal fate of the Romanovs and the legal status of the Crown open."
+    },
+    {
+     "t": "h",
+     "text": "RSFSR under Nikolai Bukharin"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/russia/bukharin.webp",
+     "flag": "assets/russia/communist.webp",
+     "flagAlt": "Flag for the communist path",
+     "eyebrow": "Communist  •  RCP (Russian Communist Party)",
+     "name": "Nikolai Bukharin",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "A communist victory under Bukharin would proclaim the Russian Soviet Federative Socialist Republic. Its red flag carries the gold Cyrillic initials РСФСР. The title describes the Russian republic. Any later union with other republics would require a separate political settlement."
+    }
+   ]
+  }
+ ],
+ "intro": "The Russian Empire is a federal parliamentary monarchy under Tsar Michael II Romanov. It emerged from the White victory of 1925 and the constitutional settlement of 1930, which preserved the dynasty while making the cabinet answerable to an elected Duma. Prime Minister Pyotr Wrangel, who held Crimea during the civil war, heads the government from Moscow."
+}

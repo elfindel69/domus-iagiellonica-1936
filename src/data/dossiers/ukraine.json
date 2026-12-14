@@ -1,0 +1,305 @@
+{
+ "eyebrow": "Europe · 1 January 1936",
+ "title": "Ukrainian State",
+ "flag": {
+  "src": "assets/ukraine/state.webp",
+  "alt": "Light blue and gold flag bearing the Cossack musketeer and trident",
+  "caption": "Flag of the Ukrainian State on 1 January 1936"
+ },
+ "opening": [
+  {
+   "src": "assets/ukraine/prokopovych.webp",
+   "name": "Viacheslav Prokopovych",
+   "role": "Head of state from January 1936"
+  }
+ ],
+ "facts": [
+  [
+   "Capital",
+   "Kyiv"
+  ],
+  [
+   "Head of state",
+   "Viacheslav Kostiantynovych Prokopovych"
+  ],
+  [
+   "Government",
+   "Authoritarian republic with Hetmanate traditions"
+  ],
+  [
+   "Legislature",
+   "State Duma, with limited powers"
+  ],
+  [
+   "Currency",
+   "Karbovanets"
+  ],
+  [
+   "Motto",
+   "Слава Україні! Гетьманові слава! (Glory to Ukraine! Glory to the Hetman!)"
+  ],
+  [
+   "Anthem",
+   "Ще не вмерла України (Ukraine Has Not Yet Perished)"
+  ],
+  [
+   "Arms",
+   "Golden Cossack musketeer with a trident crest"
+  ],
+  [
+   "Opening flag",
+   "Light blue and gold with the Cossack arms"
+  ]
+ ],
+ "anthem": {
+  "fact": "Anthem",
+  "src": "assets/ukraine/anthem.mp3",
+  "credit": "Performed by the U.S. Navy Band"
+ },
+ "sections": [
+  {
+   "id": "ukr-government",
+   "title": "Government and diplomacy",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Government and society"
+    },
+    {
+     "t": "p",
+     "text": "Military-appointed governors administer the provinces. The State Duma can air regional concerns but exercises little power. The Ukrainian National Army and the Hetmanic Guard sustain the regime, while the UBZ political police suppress dissent and monitor minority communities."
+    },
+    {
+     "t": "p",
+     "text": "The state promotes a Cossack Renaissance in education, art and public ceremony. The Orthodox Church influences schools and civic rituals, and the government prioritises Ukrainian in public life."
+    },
+    {
+     "t": "h",
+     "text": "Diplomacy"
+    },
+    {
+     "t": "p",
+     "text": "Ukraine seceded from Russia in 1920. At Riga in 1921, Poland–Lithuania recognised its independence, while Galicia and Volhynia remained in the Commonwealth. Kyiv maintains embassies in Warsaw, Moscow, Paris and Berlin and sends observers to the League of Kings. Both neighbouring powers continue to exert pressure on Ukrainian affairs."
+    }
+   ]
+  },
+  {
+   "id": "ukr-territory",
+   "title": "Territory and leadership",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Region",
+       "Role in the 1936 profile"
+      ],
+      [
+       "Kyiv",
+       "Capital, administrative centre and focus of the Cossack revival"
+      ],
+      [
+       "Zhytomyr, Proskuriv, Vinnytsia",
+       "Western interior with pro-Polish sentiment"
+      ],
+      [
+       "Chernihiv, Sumy, Poltava",
+       "Historic Hetmanate provinces and nationalist strongholds"
+      ],
+      [
+       "Kharkiv, Stalino, Voroshilovgrad",
+       "Eastern industrial districts under strict surveillance"
+      ],
+      [
+       "Cherkasy, Mykolaiv, Zaporizhzhia, Dnipropetrovsk",
+       "Riverine provinces with Cossack traditions and a strong military presence"
+      ],
+      [
+       "Kherson, Odesa, Balta–Tiraspol",
+       "Black Sea ports and strategic border districts"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Leadership since independence"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Years",
+       "Government or head of state"
+      ],
+      [
+       "1917–1921",
+       "Provisional governments and the Central Rada"
+      ],
+      [
+       "1921–1926",
+       "Symon Petliura"
+      ],
+      [
+       "1926–1936",
+       "Andrii Livytskyi"
+      ],
+      [
+       "1936 onward",
+       "Viacheslav Prokopovych"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Selected chronology"
+    },
+    {
+     "t": "p",
+     "text": "The DOI chronology traces statehood to Kyivan Rus’ and its Christianisation in 988. It records the sack of Kyiv in 1169 and the Mongol sack in 1240. After the Polish–Lithuanian Commonwealth formed in 1569, Ukrainian lands came under the Polish Crown. The timeline records failed revolts in 1648 and 1848."
+    },
+    {
+     "t": "p",
+     "text": "The Ukrainian People’s Republic was proclaimed in 1917. Ukraine seceded from Russia in 1920, and Poland–Lithuania recognised its independence at Riga in 1921. Petliura established the first stable post-independence government that year. Livytskyi laid the foundations of the authoritarian state before Prokopovych succeeded him in January 1936."
+    }
+   ]
+  },
+  {
+   "id": "ukr-campaign-routes",
+   "title": "Political roster and campaign routes",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Prokopovych leads the non-aligned starting government. The other four slots are alternate campaign outcomes. Skoropadskyi’s route makes the Hetmanate hereditary."
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/ukraine/levytsky.webp",
+     "flag": "assets/ukraine/republic.webp",
+     "flagAlt": "Blue and gold bicolour",
+     "eyebrow": "Democratic · UNDO",
+     "name": "Kost Levytsky",
+     "lines": [
+      "Ukrainian National Democratic Alliance",
+      "Republic of Ukraine"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/ukraine/khrushchev.webp",
+     "flag": "assets/ukraine/socialist.webp",
+     "flagAlt": "Red flag with yellow initials and a hammer and sickle",
+     "eyebrow": "Communist · KPU",
+     "name": "Nikita Khrushchev",
+     "lines": [
+      "Komunistychna partiia Ukrainy",
+      "Ukrainian Socialist Republic"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/ukraine/bandera.webp",
+     "flag": "assets/ukraine/nationalist.webp",
+     "flagAlt": "Gold sword-trident on a blue field",
+     "eyebrow": "Fascist · OUN",
+     "name": "Stepan Bandera",
+     "lines": [
+      "Orhanizatsiia ukrainskykh natsionalistiv",
+      "Ukrainian Nationalist State"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/ukraine/prokopovych.webp",
+     "flag": "assets/ukraine/state.webp",
+     "flagAlt": "Light blue and gold flag with Cossack arms",
+     "eyebrow": "Starting government · Non-aligned · UPP",
+     "name": "Viacheslav Prokopovych",
+     "lines": [
+      "Ukrainian Progress Party",
+      "Ukrainian State"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/ukraine/skoropadskyi.webp",
+     "flag": "assets/ukraine/hetmanate.webp",
+     "flagAlt": "Blue and gold flag with crowned arms",
+     "eyebrow": "Monarchist · USKhD",
+     "name": "Pavlo Skoropadskyi",
+     "lines": [
+      "Ukrainian Union of Agrarians-Statists",
+      "Hetmanate of Ukraine"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "The two Hetmanate traditions"
+    },
+    {
+     "t": "p",
+     "text": "The Ukrainian State uses a Cossack musketeer and trident to represent the existing republic. The hereditary route uses crowned arms and reserves the country label Hetmanate of Ukraine for Skoropadskyi’s settlement."
+    }
+   ]
+  },
+  {
+   "id": "ukr-armed-forces",
+   "title": "Armed forces and game setup",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Forces in the lore"
+    },
+    {
+     "t": "p",
+     "text": "The country profile puts the Ukrainian National Army at 250,000 men under arms and describes its doctrine as drawing on Polish and Cossack traditions. The Hetmanic Guard serves as an elite force loyal to the government."
+    },
+    {
+     "t": "h",
+     "text": "Opening game settings"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Item",
+       "Supplied implementation"
+      ],
+      [
+       "Capital and resources",
+       "Kyiv (state 202), three research slots and five convoys."
+      ],
+      [
+       "Politics",
+       "Monarchist ruling party. The last election is dated 26 March 1934. The interval is 60 months and elections are disabled."
+      ],
+      [
+       "Popularity",
+       "55% monarchist, 20% democratic, 10% communist, 10% fascist and 5% non-aligned."
+      ],
+      [
+       "Deployed formations",
+       "Three infantry divisions and two cavalry brigades in UKR_1936.txt. Both templates have recon support. No air wings or warships are listed in the opening order of battle."
+      ],
+      [
+       "Starting production",
+       "One factory each on infantry equipment and support equipment."
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Lore and implementation gaps"
+    },
+    {
+     "t": "p",
+     "text": "The profile’s manpower figure describes the lore. The five scripted formations describe the opening deployment."
+    },
+    {
+     "t": "h",
+     "text": "Sources"
+    }
+   ]
+  }
+ ],
+ "intro": "Viacheslav Prokopovych takes office in Kyiv in January 1936 with military backing. The Ukrainian State, also called the Ukrainian Hetmanate in the lore, is an authoritarian republic whose public institutions draw on Cossack traditions. It maintains its independence between Poland–Lithuania and Russia."
+}

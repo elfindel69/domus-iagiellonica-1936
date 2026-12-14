@@ -1,0 +1,343 @@
+{
+ "eyebrow": "Europe · 1 January 1936",
+ "title": "German Empire",
+ "native": [
+  {
+   "text": "Deutsches Kaiserreich",
+   "lang": "de"
+  }
+ ],
+ "flag": {
+  "src": "assets/germany/imperial-tricolour.webp",
+  "alt": "Black, white and red imperial tricolour",
+  "caption": "Imperial tricolour on 1 January 1936"
+ },
+ "opening": [
+  {
+   "src": "assets/germany/wilhelm-iii.webp",
+   "name": "Wilhelm III",
+   "role": "Kaiser since 1918"
+  },
+  {
+   "src": "assets/germany/hugenberg.webp",
+   "name": "Alfred Hugenberg",
+   "role": "Reich chancellor since 1933"
+  }
+ ],
+ "facts": [
+  [
+   "Capital",
+   "Berlin"
+  ],
+  [
+   "System",
+   "Constitutional monarchy"
+  ],
+  [
+   "Head of state",
+   "Wilhelm III"
+  ],
+  [
+   "Head of government",
+   "Alfred Hugenberg (DNVP)"
+  ],
+  [
+   "Currency",
+   "Reichsmark (ℛℳ)"
+  ],
+  [
+   "Motto",
+   "Gott mit uns (God with Us)"
+  ],
+  [
+   "State anthem",
+   "Das Lied der Deutschen (Deutschlandlied)"
+  ],
+  [
+   "Coat of arms",
+   "Imperial eagle beneath the crown of Charlemagne, surrounded by the Order of the Black Eagle"
+  ],
+  [
+   "Starting flag",
+   "Black–white–red imperial tricolour"
+  ]
+ ],
+ "anthem": {
+  "fact": "State anthem",
+  "src": "assets/germany/deutschlandlied.ogg",
+  "credit": "Performed by the U.S. Navy Band"
+ },
+ "sections": [
+  {
+   "id": "ger-government",
+   "title": "Government and territory in 1936",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Die Wacht am Rhein serves as a military and patriotic song."
+    },
+    {
+     "t": "h",
+     "text": "Governmental structure"
+    },
+    {
+     "t": "p",
+     "text": "The Kaiser exercises symbolic and religious authority and appoints or dismisses the chancellor. Dissolving the Reichstag requires Bundesrat consent. The chancellor heads the government and answers to both the Kaiser and the Reichstag. Universal male suffrage elects the Reichstag. The Bundesrat represents princes and state governments and can check legislation."
+    },
+    {
+     "t": "h",
+     "text": "Territory in 1936"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Region",
+       "Political and economic profile"
+      ],
+      [
+       "Weser-Ems, Hannover, Westfalen",
+       "Industrial Ruhr and Lower Saxony"
+      ],
+      [
+       "Rhineland, Moselland, Hessen",
+       "Catholic strongholds and conservative monarchist constituencies"
+      ],
+      [
+       "Thüringen, Franken, Sachsen",
+       "Cultural and industrial centres with active nationalist movements"
+      ],
+      [
+       "Holstein, Schleswig, Mecklenburg",
+       "Northern Protestant strongholds"
+      ],
+      [
+       "Brandenburg, Berlin",
+       "Prussian heartland and capital region"
+      ],
+      [
+       "Württemberg, Baden",
+       "Southern states with mixed Protestant and Catholic populations"
+      ],
+      [
+       "Oberbayern, Niederbayern",
+       "Bavarian monarchist and nationalist strongholds"
+      ],
+      [
+       "Vorpommern",
+       "Conservative frontier region facing Poland–Lithuania"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ger-history",
+   "title": "From unification to the Hugenberg cabinet",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Germany unified in 1871. Entente forces reached German territory in early 1918. Wilhelm II abdicated on 12 March 1918 and Wilhelm III succeeded him. On 15 March, the Stettin armistice ended fighting on the eastern front and the Rethondes armistice ended fighting on the western front. Georg von Hertling remained chancellor through the armistices and was succeeded by Prince Maximilian of Baden on 3 October."
+    },
+    {
+     "t": "p",
+     "text": "The January 1919 Treaty of Versailles returned Alsace-Lorraine to France, ceded Eupen-Malmedy to Belgium, removed Germany’s colonies and imposed reparations and disarmament. The Great Depression undermined the parliamentary coalition in 1929–1932, and emergency government expanded under Brüning, Papen and Schleicher. Wilhelm III appointed Alfred Hugenberg of the DNVP in 1933. Röhm re-created the German Workers’ Party (DAP) in 1934, and its SA became a rival to the regular army. In 1935, Hugenberg’s government excluded Jews from public service and the armed forces and imposed university quotas."
+    },
+    {
+     "t": "h",
+     "text": "German emperors"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Reign",
+       "House of Hohenzollern"
+      ],
+      [
+       "1871–1888",
+       "Wilhelm I"
+      ],
+      [
+       "1888",
+       "Frederick III"
+      ],
+      [
+       "1888–1918",
+       "Wilhelm II"
+      ],
+      [
+       "1918–present",
+       "Wilhelm III"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Imperial chancellors"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Period recorded in the revised timeline",
+       "Chancellor"
+      ],
+      [
+       "Through the March 1918 armistices – 3 October 1918",
+       "Georg von Hertling"
+      ],
+      [
+       "From 3 October 1918",
+       "Prince Maximilian of Baden"
+      ],
+      [
+       "Emergency governments, 1929–1932",
+       "Heinrich Brüning, Franz von Papen and Kurt von Schleicher"
+      ],
+      [
+       "1933–present",
+       "Alfred Hugenberg"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Rearmament and foreign policy"
+    },
+    {
+     "t": "p",
+     "text": "Hugenberg continues rearmament under the constraints of Versailles. Road construction, air prototypes and naval modernisation support the buildup. Berlin seeks treaty revision, the return of Alsace-Lorraine and renewed colonial influence. Relations with France and Poland–Lithuania remain strained. The profile places Germany in the League of Kings and describes an uneasy neutrality with Russia."
+    }
+   ]
+  },
+  {
+   "id": "ger-campaign-routes",
+   "title": "Political roster and campaign routes",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The Reich opens under Hugenberg’s cabinet with Wilhelm III as head of state. The country names below are game labels or campaign outcomes. The Deutsches Reich and Deutsches Kaiserreich labels can describe the same imperial state under different political leadership."
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/germany/adenauer.webp",
+     "flag": "assets/germany/republican.webp",
+     "flagAlt": "Black, red and gold republican tricolour",
+     "eyebrow": "Democratic · Zentrum",
+     "name": "Konrad Adenauer",
+     "lines": [
+      "Deutsche Zentrumspartei",
+      "Bundesrepublik Deutschland (BRD)"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/germany/thaelmann.webp",
+     "flag": "assets/germany/communist.webp",
+     "flagAlt": "Black, red and gold tricolour with a hammer, compass and wreath",
+     "eyebrow": "Communist · KPD",
+     "name": "Ernst Thälmann",
+     "lines": [
+      "Kommunistische Partei Deutschlands",
+      "Deutsche Demokratische Republik (DDR)"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/germany/hugenberg.webp",
+     "flag": "assets/germany/imperial-tricolour.webp",
+     "flagAlt": "Black, white and red imperial tricolour",
+     "eyebrow": "Non-aligned · DNVP",
+     "name": "Alfred Hugenberg",
+     "lines": [
+      "Deutschnationale Volkspartei",
+      "Deutsches Reich"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/germany/roehm.webp",
+     "flag": "assets/germany/fascist.webp",
+     "flagAlt": "Diagonal black, white and red bands with a cogwheel and cross",
+     "eyebrow": "Fascist · DAP",
+     "name": "Ernst Röhm",
+     "lines": [
+      "Deutsche Arbeiterpartei",
+      "Deutscher Volksstaat (DVS)"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/germany/wilhelm-iii.webp",
+     "flag": "assets/germany/monarchist.webp",
+     "flagAlt": "Black, white and red tricolour with the crowned imperial eagle",
+     "eyebrow": "Monarchist · Hohenzollern",
+     "name": "Wilhelm III",
+     "lines": [
+      "Haus Hohenzollern",
+      "Deutsches Kaiserreich (Kaiserreich)"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Adenauer’s constitutional settlement"
+    },
+    {
+     "t": "p",
+     "text": "Adenauer can first become chancellor within the Empire. Ratifying the constitutional settlement keeps Wilhelm III as head of state and makes the cabinet answerable to the Reichstag. The cross flag marks ratification. Proclaiming a federal republic instead unlocks the BRD name and plain black–red–gold flag."
+    },
+    {
+     "t": "figure",
+     "src": "assets/germany/constitutional-settlement.webp",
+     "alt": "Red flag with a gold-edged black cross",
+     "caption": "Flag of Adenauer’s constitutional monarchy settlement"
+    },
+    {
+     "t": "h",
+     "text": "Pressure on the government"
+    },
+    {
+     "t": "p",
+     "text": "Zentrum can withdraw support and seek a parliamentary majority with liberal and SPD deputies. The banned KPD operates underground, with Thälmann’s route beginning with labour mobilisation. Röhm challenges the regular army’s control of rearmament. Wilhelm’s route turns on whether he can assemble enough support for a Crown-backed cabinet."
+    }
+   ]
+  },
+  {
+   "id": "ger-armed-forces",
+   "title": "Armed forces and game setup",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The 1936 history starts Germany in Berlin with four research slots, 75% stability, 30% war support and 200 convoys. It records 5 March 1933 as the last election and sets a four-year election interval. Elections are disabled at the start."
+    },
+    {
+     "t": "h",
+     "text": "Opening orders of battle"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Service",
+       "Supplied 1936 order of battle"
+      ],
+      [
+       "Army · No Step Back",
+       "26 formations, comprising 21 infantry divisions, three Panzer divisions, one motorised infantry division and one mountain brigade."
+      ],
+      [
+       "Navy · Man the Guns",
+       "38 ships, comprising two battleships, two heavy cruisers, eight light cruisers, twelve destroyer-class vessels and fourteen submarines. Wilhelmshaven and Kiel are the fleet bases. Admiral Scheer is pride of the fleet."
+      ],
+      [
+       "Air force · By Blood Alone",
+       "876 aircraft, including four transports. Berlin, Kassel, Munich and Kiel host He 51 fighters, Do 23 and Ju 86 bombers, Hs 123 attack aircraft and Do 22 naval aircraft. The file queues Bf 109 D, Ju 87 and He 111 production."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "intro": "Kaiser Wilhelm III reigns in January 1936 while Alfred Hugenberg heads the DNVP government. Hugenberg increasingly curtails the authority of the Reichstag and the Crown. Ernst Röhm’s DAP and SA form a rival centre of power."
+}

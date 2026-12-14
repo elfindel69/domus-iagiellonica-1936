@@ -1,0 +1,514 @@
+{
+ "eyebrow": "Americas · 1 January 1936",
+ "title": "Federal Kingdom of America",
+ "flag": {
+  "src": "assets/america/royal.webp",
+  "alt": "Red and white stripes with a crowned eagle in a ring of stars on a navy canton",
+  "caption": "National flag of the Federal Kingdom of America"
+ },
+ "opening": [
+  {
+   "src": "assets/america/john-i.webp",
+   "name": "John I Washington",
+   "role": "King since 1920"
+  },
+  {
+   "src": "assets/america/roosevelt.webp",
+   "name": "Franklin D. Roosevelt",
+   "role": "Prime minister since 1933"
+  }
+ ],
+ "facts": [
+  [
+   "Capital",
+   "Washington, D.C."
+  ],
+  [
+   "Government",
+   "Federal parliamentary monarchy"
+  ],
+  [
+   "Head of state",
+   "John I Washington"
+  ],
+  [
+   "Head of government",
+   "Franklin D. Roosevelt"
+  ],
+  [
+   "Legislature",
+   "Congress of the Kingdom, comprising the Senate and House of Representatives"
+  ],
+  [
+   "Currency",
+   "American dollar (FKD, $)"
+  ],
+  [
+   "Motto",
+   "E Pluribus Unum (Out of Many, One)"
+  ],
+  [
+   "National anthem",
+   "Hail Columbia"
+  ]
+ ],
+ "anthem": {
+  "fact": "National anthem",
+  "src": "assets/america/hail-columbia.ogg",
+  "credit": "Performed by the United States Navy Band Ceremonial Band"
+ },
+ "sections": [
+  {
+   "id": "fka-constitution",
+   "title": "Crown, Congress and national symbols",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "National symbols"
+    },
+    {
+     "t": "p",
+     "text": "A crowned eagle sits within a ring of thirteen white stars in the navy canton. Thirteen red and white stripes mark the founding states. The flag combines the emblems of the union and the Crown."
+    },
+    {
+     "t": "h",
+     "text": "The Crown and Congress"
+    },
+    {
+     "t": "p",
+     "text": "The prime minister is accountable to both the monarch and Congress. The King appoints the prime minister, who needs congressional confidence to govern. The King can dismiss a ministry and Congress can withdraw its support. A successor must be able to command that support. Congress controls federal law, taxation and expenditure, while the states retain the powers reserved to them by the Constitution."
+    }
+   ]
+  },
+  {
+   "id": "fka-founding",
+   "title": "Founding and continental expansion",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The constitutional settlement"
+    },
+    {
+     "t": "p",
+     "text": "The War of Independence ended with the Treaty of Paris, which recognised American independence in 1783. The constitutional monarchy emerged as a compromise among states that wanted a common head of state and limits on the power of the new federal executive. George Washington was crowned George I on 30 April 1789, founding the Federal Kingdom of America."
+    },
+    {
+     "t": "h",
+     "text": "The Great Push West"
+    },
+    {
+     "t": "figure",
+     "src": "assets/america/map-1815.webp",
+     "alt": "Political world map in 1815",
+     "caption": "1815 · New Spain holds Florida and Louisiana."
+    },
+    {
+     "t": "figure",
+     "src": "assets/america/map-1836.webp",
+     "alt": "Political world map in 1836",
+     "caption": "1836 · The FKA holds Florida. Mexico holds Louisiana and Texas."
+    },
+    {
+     "t": "figure",
+     "src": "assets/america/map-1875.webp",
+     "alt": "Political world map in 1875",
+     "caption": "1875 · The FKA reaches the Pacific and includes Alaska."
+    },
+    {
+     "t": "p",
+     "text": "Spain retained Louisiana after the founding of the FKA. Under the working chronology, Spain ceded Florida in 1819, before Mexican independence. Louisiana, including New Orleans and the Missouri corridor, passed to Mexico. Florida gave the FKA Gulf ports, but merchants shipping down the Mississippi still depended on access to New Orleans."
+    },
+    {
+     "t": "p",
+     "text": "The Texan revolt of the late 1830s set the Great Push West in motion. Disputes over support for the rebels and access to the lower river could draw the FKA into its first confrontation with Mexico. In the draft sequence, an early-1840s settlement brings New Orleans and the lands of present-day Louisiana and Arkansas into the federation. Texas’s proposed admission in 1845 provides the immediate cause for renewed war."
+    },
+    {
+     "t": "p",
+     "text": "The proposed FKA–Mexican War of 1846–1848 ends with the transfer of California and other southwestern lands, the Missouri corridor, and much of the upper Mississippi and central plains. Oregon follows a separate boundary settlement, with the future states of Oregon, Washington and Idaho in the FKA and British Columbia under Canada by 1875. Alaska comes to the kingdom through the 1867 purchase from Russia."
+    },
+    {
+     "t": "p",
+     "text": "Treaties could transfer claims between governments while Indigenous nations still controlled communities, land and routes across the interior. The maps show territorial affiliation. Statehood followed under a separate process."
+    },
+    {
+     "t": "h",
+     "text": "The American Civil War"
+    },
+    {
+     "t": "p",
+     "text": "The 1860 split over slavery led to a secession crisis. Edward II appointed Abraham Lincoln in 1861 after he secured congressional support. The King offered mediation and refused to recognise unilateral secession. Kentucky and Missouri stayed in the federation, while South Carolina and a core of Deep South states broke away. The smaller rebellion centred on the lower Mississippi and the Gulf."
+    },
+    {
+     "t": "p",
+     "text": "Lincoln’s wartime emancipation applied in rebel territory as federal forces regained control. Slavery persisted in loyal slave states until federal abolition in 1880 under Rutherford B. Hayes."
+    }
+   ]
+  },
+  {
+   "id": "fka-statehood",
+   "title": "Territorial government and statehood",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Admission to the federation"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Status",
+       "Constitutional effect"
+      ],
+      [
+       "Associated Territory",
+       "The accession compact preserves local institutions and existing law. The FKA assumes responsibility for defence and foreign relations."
+      ],
+      [
+       "Incorporated Territory",
+       "An act of Congress establishes territorial government under the federal framework and can authorise a state constitutional convention."
+      ],
+      [
+       "State",
+       "Congress admits the state with its own constitution, voting representatives in the House and senators."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "States use their real-world boundaries. An associated or incorporated territory can cover several future states. Before 1880, a new state’s constitutional convention decides whether to permit or prohibit slavery. Existing territorial law carries over at association and can be altered at incorporation, subject to the accession compact. Federal abolition in 1880 ends the state option throughout the kingdom."
+    },
+    {
+     "t": "h",
+     "text": "Admission register"
+    },
+    {
+     "t": "p",
+     "text": "The founding states are Connecticut, Delaware, Georgia, Maryland, Massachusetts, New Hampshire, New Jersey, New York, North Carolina, Pennsylvania, Rhode Island, South Carolina and Virginia. Their individual accession dates depend on ratification of the DOI Constitution."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "State",
+       "Admission",
+       "State",
+       "Admission"
+      ],
+      [
+       "Vermont",
+       "4 Mar 1791",
+       "Minnesota",
+       "11 May 1858"
+      ],
+      [
+       "Kentucky",
+       "1 Jun 1792",
+       "Oregon",
+       "14 Feb 1859 *"
+      ],
+      [
+       "Tennessee",
+       "1 Jun 1796",
+       "Kansas",
+       "29 Jan 1861"
+      ],
+      [
+       "Ohio",
+       "1 Mar 1803",
+       "West Virginia",
+       "20 Jun 1863 †"
+      ],
+      [
+       "Indiana",
+       "11 Dec 1816",
+       "Nevada",
+       "31 Oct 1864 *"
+      ],
+      [
+       "Mississippi",
+       "10 Dec 1817",
+       "Nebraska",
+       "1 Mar 1867"
+      ],
+      [
+       "Illinois",
+       "3 Dec 1818",
+       "Colorado",
+       "1 Aug 1876"
+      ],
+      [
+       "Alabama",
+       "14 Dec 1819",
+       "North Dakota",
+       "2 Nov 1889"
+      ],
+      [
+       "Maine",
+       "Open",
+       "South Dakota",
+       "2 Nov 1889"
+      ],
+      [
+       "Michigan",
+       "26 Jan 1837",
+       "Montana",
+       "8 Nov 1889"
+      ],
+      [
+       "Louisiana",
+       "1844 †",
+       "Washington",
+       "11 Nov 1889"
+      ],
+      [
+       "Florida",
+       "3 Mar 1845",
+       "Idaho",
+       "3 Jul 1890"
+      ],
+      [
+       "Texas",
+       "29 Dec 1845 *",
+       "Wyoming",
+       "10 Jul 1890"
+      ],
+      [
+       "Arkansas",
+       "1848 †",
+       "Utah",
+       "4 Jan 1896"
+      ],
+      [
+       "Wisconsin",
+       "29 May 1848",
+       "Oklahoma",
+       "16 Nov 1907"
+      ],
+      [
+       "Missouri",
+       "1850 †",
+       "New Mexico",
+       "6 Jan 1912"
+      ],
+      [
+       "Iowa",
+       "1853 †",
+       "Arizona",
+       "14 Feb 1912"
+      ],
+      [
+       "California",
+       "1858 †",
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "† DOI draft date or basis for admission.   * Historical date pending a territorial or political settlement."
+    }
+   ]
+  },
+  {
+   "id": "fka-1936",
+   "title": "America on 1 January 1936",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The Depression and the New Deal"
+    },
+    {
+     "t": "p",
+     "text": "Roosevelt has led the government since 1933, four years after the crash. His New Deal puts relief, public works and economic recovery before Congress. The scale of the programme raises a federal question. Washington can finance programmes across state lines, but governors and legislators still have to agree on how money is spent and what conditions come with it."
+    },
+    {
+     "t": "p",
+     "text": "John I succeeded George III in 1920. Under the founding settlement, the Crown can appoint and dismiss ministers, while Congress controls the legislation and revenue on which a ministry depends. In 1936 the use of the royal power to dismiss a prime minister with clear congressional support would put that balance under strain."
+    },
+    {
+     "t": "h",
+     "text": "The Great War and postwar neutrality"
+    },
+    {
+     "t": "p",
+     "text": "The FKA entered the Great War in 1917 after German submarine warfare. Its expeditionary force supported the Entente before Germany’s surrender in March 1918. The kingdom returned to neutrality after the war. The Russian civil-war dossier also records American food, vehicles, medical supplies and reconstruction loans to the White coalition. Those commitments give Washington a precedent for aiding former partners while remaining outside a standing wartime alliance."
+    },
+    {
+     "t": "h",
+     "text": "The states and territories"
+    },
+    {
+     "t": "p",
+     "text": "The working 1936 register comprises 48 contiguous states. Washington, D.C. is the federal capital. Alaska is under the Crown following the 1867 purchase and sits outside the 48-state count. The admission register does not determine Alaska’s territorial classification, Hawaii’s position or the full overseas inventory for 1936."
+    },
+    {
+     "t": "h",
+     "text": "Open points for the next revision"
+    }
+   ]
+  },
+  {
+   "id": "fka-campaign-paths",
+   "title": "Political roster and campaign paths",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "On 1 January 1936, King John I Washington is head of state and Franklin D. Roosevelt is already prime minister. The kingdom opens under the monarchist country name. The democratic slot represents a possible campaign outcome under Roosevelt, who governs within the parliamentary monarchy at the start."
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/america/john-i.webp",
+     "flag": "assets/america/royal.webp",
+     "flagAlt": "Crowned eagle with a ring of stars",
+     "eyebrow": "Starting government · Federal King’s Party",
+     "name": "John I Washington",
+     "lines": [
+      "Federal Kingdom of America"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/america/roosevelt.webp",
+     "flag": "assets/america/democratic.webp",
+     "flagAlt": "Stars and Stripes",
+     "eyebrow": "Democratic · Labor Party",
+     "name": "Franklin D. Roosevelt",
+     "lines": [
+      "United States"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/america/browder.webp",
+     "flag": "assets/america/communist.webp",
+     "flagAlt": "Gold hammer and stars on a red field with stripes",
+     "eyebrow": "Communist · Communist Party USA",
+     "name": "Earl Browder",
+     "lines": [
+      "Communist States of America"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/america/lindbergh.webp",
+     "flag": "assets/america/fascist.webp",
+     "flagAlt": "White fasces and stars on a navy field with stripes",
+     "eyebrow": "Fascist · Silver Legion of America",
+     "name": "Charles Lindbergh",
+     "lines": [
+      "Free American Empire"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/america/long.webp",
+     "flag": "assets/america/non-aligned.webp",
+     "flagAlt": "White eagle on a blue canton with stripes",
+     "eyebrow": "Non-aligned · Share Our Wealth",
+     "name": "Huey P. Long",
+     "lines": [
+      "America"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Constitutional questions"
+    },
+    {
+     "t": "p",
+     "text": "Roosevelt’s democratic route would need to establish what changes when the kingdom takes the name United States. A republican outcome would require a break with the Crown and a new arrangement for the head of state. The opening New Deal proceeds under John I."
+    },
+    {
+     "t": "p",
+     "text": "Long’s Share Our Wealth challenges Roosevelt’s New Deal. Lindbergh heads the Silver Legion path."
+    },
+    {
+     "t": "h",
+     "text": "Localisation notes"
+    },
+    {
+     "t": "p",
+     "text": "All five slots use American as the adjective. The non-aligned party label is Share Our Wealth, with Share Our Wealth Society as the long form."
+    },
+    {
+     "t": "p",
+     "text": "The Monarchist Party and the American Labour Party are the FKA’s two main parliamentary parties, corresponding to the Republicans and Democrats of the historical timeline. USA_republican_party names the Monarchist Party. USA_democratic_party uses Labor Party as the American Labour Party’s display label. USA_monarchist_party displays Federal King’s Party for the monarchist slot."
+    }
+   ]
+  },
+  {
+   "id": "fka-labour-party",
+   "title": "American Labour Party",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Founded in 1828, the American Labour Party is one of the kingdom’s two major parliamentary parties. Its principal rival since the 1850s has been the Monarchist Party. Both parties are broad coalitions whose factions often disagree on policy. The American Labour Party is commonly described in the kingdom as the world’s oldest active political party."
+    },
+    {
+     "t": "h",
+     "text": "Founding and the Jackson coalition"
+    },
+    {
+     "t": "p",
+     "text": "Martin Van Buren built the party by assembling politicians in every state behind Andrew Jackson, whose standing as a war hero gave the coalition a national figure. The party traces its political ancestry to the Democratic-Republican Party. Before 1860 it favoured a strong prime minister, agrarian interests and territorial expansion. It defended the interests of the slave states and opposed a national bank and high tariffs."
+    },
+    {
+     "t": "h",
+     "text": "The slavery split and the years in opposition"
+    },
+    {
+     "t": "p",
+     "text": "The Great Push West repeatedly brought the status of slavery before Congress as new states applied for admission. In 1860, the issue split the Labour Party. It won only two general elections between 1860 and 1910. Federal abolition in 1880 removed slavery from future admission debates. In the late nineteenth century, Labour continued to oppose high tariffs while its own factions fought over the gold standard."
+    },
+    {
+     "t": "h",
+     "text": "Wilson and Roosevelt"
+    },
+    {
+     "t": "p",
+     "text": "In the early twentieth century the party supported progressive reforms and opposed imperialism. Woodrow Wilson led Labour to general-election victories in 1912 and 1916. Franklin D. Roosevelt’s coalition brought the party back to government after the 1932 election. He took office as prime minister in 1933 under John I Washington."
+    },
+    {
+     "t": "p",
+     "text": "By January 1936, the New Deal had made American liberalism, a form of social liberalism, the party’s dominant current. Its programme included Social Security and unemployment insurance. Recent European immigrants became an important source of support, while the conservative pro-business wing lost influence. Centrist, social democratic and left-libertarian factions remained part of the coalition."
+    }
+   ]
+  },
+  {
+   "id": "fka-armed-forces",
+   "title": "Armed forces and opening setup",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The 1 January 1936 game setup starts the Federal Kingdom of America in Washington, D.C., with monarchist rule and elections every four years. The last election is dated 8 November 1932. The opening figures are 75% stability, 0% war support and four research slots."
+    },
+    {
+     "t": "h",
+     "text": "Starting political settings"
+    },
+    {
+     "t": "p",
+     "text": "Starting popularity is 55% monarchist, 20% democratic, 12% fascist, 12% non-aligned and 1% communist. The congressional support counters start at 48 of 96 senators and 218 of 435 representatives. The country history applies Undisturbed Isolation, Great Depression, Disarmed Nation, Free Trade and Home of the Free."
+    },
+    {
+     "t": "h",
+     "text": "Opening orders of battle"
+    },
+    {
+     "t": "p",
+     "text": "Army. The land file lists 36 formations across four deployed templates. There are 19 National Guard divisions, seven infantry divisions, nine garrison brigades and one cavalry division. The file also defines a Marine Brigade template. Postings outside the contiguous states include Puerto Rico, the Panama Canal Zone, Alaska, Hawaii, the Philippines and Pacific island garrisons."
+    },
+    {
+     "t": "p",
+     "text": "Navy. The Man the Guns file lists 230 ships across seven fleets, including reserves. It fields 15 battleships, four carriers, 15 heavy cruisers, 12 light cruisers, 113 destroyers and 71 submarines. The Battle Force is based at San Diego, the Atlantic Fleet at Norfolk and the Asiatic Fleet at Manila. The script designates USS West Virginia as pride of the fleet."
+    },
+    {
+     "t": "p",
+     "text": "Aviation. The By Blood Alone file lists 792 shore-based and 90 carrier aircraft. Land-based wings use P-26A fighters, A-12 attack aircraft and B-6A and B-10 bombers. Naval patrol wings use P2Ys. Ranger, Lexington and Saratoga carry F4Bs, SBU Corsairs and BM-2s. P-35A production is already queued."
+    }
+   ]
+  }
+ ],
+ "intro": "The Federal Kingdom of America is a federal parliamentary monarchy under King John I Washington. Prime Minister Franklin D. Roosevelt leads the government from Washington, D.C. In 1936, the New Deal is testing how much responsibility the federal government can take for economic recovery in a federation where the states retain substantial authority."
+}

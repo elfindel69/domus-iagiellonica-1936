@@ -1,0 +1,213 @@
+{
+ "eyebrow": "Europe · 1 January 1936",
+ "title": "United Kingdom",
+ "native": [
+  {
+   "text": "United Kingdom of Great Britain and Northern Ireland",
+   "lang": "en"
+  }
+ ],
+ "flag": {
+  "src": "assets/britain/democratic.webp",
+  "alt": "Union Flag",
+  "caption": "Flag of the United Kingdom on 1 January 1936"
+ },
+ "opening": [
+  {
+   "src": "assets/britain/george-v.webp",
+   "name": "George V",
+   "role": "King on 1 January 1936"
+  },
+  {
+   "src": "assets/britain/baldwin.webp",
+   "name": "Stanley Baldwin",
+   "role": "Prime minister on 1 January 1936"
+  }
+ ],
+ "facts": [
+  [
+   "Capital",
+   "London"
+  ],
+  [
+   "Country tag",
+   "ENG"
+  ],
+  [
+   "Government",
+   "Parliamentary monarchy"
+  ],
+  [
+   "Head of state",
+   "George V"
+  ],
+  [
+   "Prime minister",
+   "Stanley Baldwin"
+  ],
+  [
+   "Royal motto",
+   "Dieu et mon Droit"
+  ],
+  [
+   "National anthem",
+   "God Save the King"
+  ]
+ ],
+ "anthem": {
+  "fact": "National anthem",
+  "src": "assets/britain/anthem.mp3",
+  "credit": "Performed by the Band of the Grenadier Guards · 1930s instrumental recording"
+ },
+ "sections": [
+  {
+   "id": "eng-politics",
+   "title": "Political paths",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Edward VIII succeeds George V later in 1936. The ensuing constitutional crisis determines who governs and whether the Crown survives. The paths below describe the planned outcomes of that crisis. Chamberlain becomes prime minister at the 1939 bookmark."
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/britain/baldwin.webp",
+     "flag": "assets/britain/democratic.webp",
+     "flagAlt": "Union Flag",
+     "eyebrow": "Democratic",
+     "name": "Stanley Baldwin",
+     "lines": [
+      "United Kingdom",
+      "Conservative Party (Tories)",
+      "Prime minister under George VI."
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/britain/chamberlain.webp",
+     "flag": "assets/britain/neutrality.webp",
+     "flagAlt": "Union Flag with a crowned shield at the centre",
+     "eyebrow": "Non-aligned",
+     "name": "Neville Chamberlain",
+     "lines": [
+      "United Kingdom",
+      "His Majesty’s Government",
+      "Prime minister under George VI."
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/britain/edward-viii.webp",
+     "flag": "assets/britain/monarchist.webp",
+     "flagAlt": "Royal Standard quartered with English lions, a Scottish lion and an Irish harp",
+     "eyebrow": "Monarchist",
+     "name": "Edward VIII",
+     "lines": [
+      "United Kingdom",
+      "House of Windsor",
+      "King and in-game leader."
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/britain/mosley.webp",
+     "flag": "assets/britain/fascism.webp",
+     "flagAlt": "Union Flag bearing a white lightning bolt in a blue roundel",
+     "eyebrow": "Fascist",
+     "name": "Oswald Mosley",
+     "lines": [
+      "British Empire",
+      "British Union of Fascists (BUF)",
+      "Prime minister under Edward VIII."
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/britain/pollitt.webp",
+     "flag": "assets/britain/communism.webp",
+     "flagAlt": "Green, white and red tricolour with a torch, crossed spears and a wheat wreath",
+     "eyebrow": "Communist",
+     "name": "Harry Pollitt",
+     "lines": [
+      "People’s Union of Britain",
+      "Communist Party of Great Britain (CPGB)",
+      "In-game leader. The monarchy is abolished on this path."
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/britain/george-vi.webp",
+     "flag": null,
+     "flagAlt": null,
+     "eyebrow": "Head of state",
+     "name": "George VI",
+     "lines": [
+      "United Kingdom",
+      "House of Windsor",
+      "Reigning monarch represented by a national spirit on the democratic and non-aligned paths."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eng-forces",
+   "title": "Armed forces and game setup",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Indicator",
+       "1 January 1936"
+      ],
+      [
+       "Stability",
+       "60%"
+      ],
+      [
+       "War support",
+       "10%"
+      ],
+      [
+       "Research slots",
+       "4"
+      ],
+      [
+       "Convoys",
+       "1,000"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Service",
+       "Starting strength",
+       "Composition"
+      ],
+      [
+       "British Army · No Step Back",
+       "34 formations",
+       "16 infantry divisions, 14 colonial garrisons, three cavalry brigades and the Royal Tank Regiment. Grand Battleplan doctrine."
+      ],
+      [
+       "Royal Navy · Man the Guns",
+       "239 ships",
+       "Five carriers, 12 battleships, three battlecruisers, 18 heavy cruisers, 31 light cruisers, 128 destroyers and 42 submarines. HMS Hood is the pride of the fleet."
+      ],
+      [
+       "Royal Air Force and Fleet Air Arm · By Blood Alone",
+       "1,346 aircraft",
+       "Hawker Furies, Fairey Gordons, Handley Page Heyfords and Vickers Vildebeests, with Hawker Nimrods and Blackburn Sharks aboard carriers."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Britain and the Federal Kingdom of America are both Allied powers at the opening bookmark, but London takes a cautious line towards Washington."
+    }
+   ]
+  }
+ ],
+ "intro": "George V reigns at the opening of 1936 while Stanley Baldwin leads the Conservative government. France and the Polish–Lithuanian Commonwealth are London’s closest partners. Britain takes a cautious line towards the Federal Kingdom of America and Russia. The succession and subsequent abdication crisis open the political branches."
+}

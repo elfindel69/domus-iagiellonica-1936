@@ -1,0 +1,904 @@
+{
+ "eyebrow": "The Commonwealth · 1 January 1936",
+ "title": "Kingdom of Poland–Lithuania",
+ "native": [
+  {
+   "text": "Królestwo Polsko-Litewskie",
+   "lang": "pl"
+  }
+ ],
+ "motto": "Pro Fide, Lege et Rege",
+ "flag": {
+  "src": "assets/commonwealth/royal.webp",
+  "alt": "Royal state flag of Poland–Lithuania: crimson, white and crimson with crowned arms",
+  "caption": "Royal state flag"
+ },
+ "opening": [
+  {
+   "src": "assets/commonwealth/john-v.webp",
+   "name": "Jan V Jagiellończyk",
+   "role": "King since 1910"
+  },
+  {
+   "src": "assets/commonwealth/skladkowski.webp",
+   "name": "F. Sławoj Składkowski",
+   "role": "Prime minister since October 1935"
+  }
+ ],
+ "facts": [
+  [
+   "Capital",
+   "Warsaw"
+  ],
+  [
+   "Government",
+   "Parliamentary constitutional monarchy"
+  ],
+  [
+   "Sovereign",
+   "King Jan V Jagiellon, reigning since 1910"
+  ],
+  [
+   "Prime minister",
+   "Felicjan Sławoj Składkowski"
+  ],
+  [
+   "Governing party",
+   "OZN — Obóz Zjednoczenia Narodowego"
+  ],
+  [
+   "Legislature",
+   "Sejm, the lower house; Senate, the upper house"
+  ],
+  [
+   "Currency",
+   "Złoty, designated PLZ"
+  ],
+  [
+   "Motto",
+   "Pro Fide, Lege et Rege — For Faith, Law, and King"
+  ],
+  [
+   "Anthem",
+   "Mazurek Dąbrowskiego"
+  ]
+ ],
+ "anthem": {
+  "fact": "Anthem",
+  "src": "assets/commonwealth/mazurek-dabrowskiego.ogg",
+  "credit": "Performed by the U.S. Navy Band"
+ },
+ "factTitle": "The Commonwealth",
+ "sections": [
+  {
+   "id": "pl-1",
+   "title": "Historical development",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The hereditary union"
+    },
+    {
+     "t": "p",
+     "text": "The kingdom’s dynastic continuity originates in the birth of Stefan Jagiellon in 1549, the son of Sigismund II and Barbara Radziwiłł. His survival provides an heir to the Polish Crown and a successor around whom a lasting union can be organised. In 1569, the Union of Lublin joins Poland and Lithuania under an effective hereditary monarchy. Stefan succeeds in 1572, beginning the line of rulers that continues to Jan V."
+    },
+    {
+     "t": "p",
+     "text": "The resulting state remains exposed to the religious and political divisions of early modern Europe. During the Thirty Years War, it joins the Catholic side, but support for the Protestant cause among some nobles creates internal unrest. A favourable settlement with Sweden in 1629 secures Riga and Latvian territories. The defeat of the Cossack rebellions in 1648 preserves the Crown’s authority in the contested eastern lands."
+    },
+    {
+     "t": "h",
+     "text": "Wars in the Baltic and the south"
+    },
+    {
+     "t": "p",
+     "text": "An alliance with Austria in 1670 brings the Commonwealth into sustained conflict with the Ottoman Empire. The Christian coalition’s victory at Vienna in 1683 is followed by further campaigns, as Austria, Poland, Russia and Venice push back Ottoman power. The Commonwealth’s southern policy develops alongside a continuing struggle for influence around the Baltic."
+    },
+    {
+     "t": "p",
+     "text": "The Great Northern War of 1700–1721 ends with the loss of Ducal Prussia (Königsberg) to Brandenburg and of Baltic territories to Russia. In exchange for peace in the Baltic, the Commonwealth also cedes Kyiv and the left bank of the Dnieper to Russia. During the War of the Austrian Succession, disagreement with Vienna prompts the Commonwealth to leave the Austrian coalition. In the Seven Years War, Prussia capitulates: Poland regains Ducal Prussia, while Silesia returns to Austria."
+    },
+    {
+     "t": "h",
+     "text": "Constitution and western expansion"
+    },
+    {
+     "t": "p",
+     "text": "The Great Sejm meets from 1788 to 1792 under Michael I and Michael II to reshape the institutions of the monarchy. On 3 May 1792, Michael II ratifies the new Commonwealth Constitution before the assembled Sejm. The settlement gives the kingdom a constitutional foundation around which its later parliamentary institutions develop."
+    },
+    {
+     "t": "p",
+     "text": "Between 1800 and 1810, the Second Northern War against Brandenburg brings Pomerania and eastern Brandenburg into the kingdom and fixes its frontier on the Oder in the Lubusz sector. John III succeeds in 1821. In the Silesian War of 1822–1825, the Commonwealth, allied with Russia, defeats Austria and acquires Silesia, extending its frontier along the Neisse; Austria keeps Austrian Silesia (Opava and Teschen). These acquisitions establish much of the western territorial framework inherited by the twentieth-century state."
+    },
+    {
+     "t": "h",
+     "text": "The Great War and its aftermath"
+    },
+    {
+     "t": "p",
+     "text": "In 1914, Poland–Lithuania enters the Great War with the Entente Monarchies — France, Britain and Russia, joined by Italy in 1915 and the Federal Kingdom of America in 1917 — against Germany, Austria-Hungary, the Ottoman Empire and Bulgaria. Commonwealth offensives are launched from Galicia and Silesia. Russia leaves the war in January 1918. Austria-Hungary surrenders on 17 February and Constantinople falls on 1 March. The Kaiser abdicates on 12 March, and on 15 March Germany accepts the Stettin armistice in the east, led by Poland–Lithuania and the FKA, and the Rethondes armistice in the west."
+    },
+    {
+     "t": "p",
+     "text": "Victory strengthens the kingdom’s international standing under Jan V. Ukraine breaks away from Russia in 1920; at Riga in 1921, the Commonwealth recognises its independence, while Galicia and Volhynia remain in the Commonwealth. The Great Depression, beginning in 1929, brings renewed pressure on the European order as nationalist and socialist movements gain support. The Commonwealth enters 1936 with its dynasty and parliamentary institutions intact, but within a continent unsettled by economic crisis and German political radicalisation."
+    }
+   ]
+  },
+  {
+   "id": "pl-2",
+   "title": "The Crown and parliamentary government",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Jan V and the dynasty"
+    },
+    {
+     "t": "p",
+     "text": "Jan V has occupied the throne since 1910, succeeding Michael III. His reign spans the Great War, the post-war settlement and the economic disruption of the early 1930s. The hereditary Crown links the institutions of the modern kingdom to the union established in the sixteenth century. It also provides a shared dynastic identity for territories with different historical traditions."
+    },
+    {
+     "t": "p",
+     "text": "The kingdom’s official style is Poland–Lithuania, while Commonwealth remains a useful name for the wider political community. The continued use of both reflects the union’s origins: a single hereditary monarchy built from historically distinct lands. The sovereign’s continuity is consequently a central element of the state’s public identity."
+    },
+    {
+     "t": "h",
+     "text": "Cabinet and legislature"
+    },
+    {
+     "t": "p",
+     "text": "Appointed in October 1935, Felicjan Sławoj Składkowski heads the government on 1 January 1936. His appointment follows the election of 8 September 1935. The ruling party in the political life of the kingdom is the OZN, the Camp of National Unity. The legislature consists of the Sejm as lower house and the Senate as upper house. Parliamentary government operates within the constitutional monarchy descended from the settlement of 1792."
+    },
+    {
+     "t": "p",
+     "text": "Recent cabinets have included Władysław Grabski, Ignacy Paderewski, Kazimierz Bartel and Janusz Jędrzejewicz. Their succession places the present ministry within an established tradition of changes of government under the same Crown. The office of prime minister and the sovereign’s position should therefore be described separately, even where both contribute to the authority of the state."
+    }
+   ]
+  },
+  {
+   "id": "pl-3",
+   "title": "Political life on 1 January 1936",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The OZN governs under Prime Minister Felicjan Sławoj Składkowski, appointed in October 1935. Jan V remains sovereign. The relationship between the royal prerogative, cabinet authority and the elected Sejm is contested, while the constituent nations press their claims concerning representation, language rights, taxation and military obligations. These tensions shape the opening situation; the later resignation of the cabinet and the decisive constitutional confrontation are possible campaign developments."
+    },
+    {
+     "t": "h",
+     "text": "Parties and their representation in the game"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Party",
+       "Full Polish name",
+       "Principal association",
+       "Support"
+      ],
+      [
+       "OZN",
+       "Obóz Zjednoczenia Narodowego",
+       "Governing party; Składkowski",
+       "17%"
+      ],
+      [
+       "BKJ",
+       "Blok Korony Jagiellońskiej",
+       "Jan V; starting display category",
+       "48%"
+      ],
+      [
+       "PSL “Piast”",
+       "Polskie Stronnictwo Ludowe “Piast”",
+       "Wincenty Witos",
+       "22%"
+      ],
+      [
+       "ONR-Falanga",
+       "Obóz Narodowo-Radykalny – Falanga",
+       "Bolesław Piasecki",
+       "9%"
+      ],
+      [
+       "KPP",
+       "Komunistyczna Partia Polski",
+       "Wanda Wasilewska",
+       "4%"
+      ]
+     ]
+    },
+    {
+     "t": "caption",
+     "text": "These are scripted game popularities. BKJ appears as the game’s ruling party because the displayed starting leader is Jan V. That interface choice does not displace the OZN as the governing party in the lore, and the percentages are not election results or parliamentary seats."
+    },
+    {
+     "t": "h",
+     "text": "Six possible political directions"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Direction",
+       "Leading figure"
+      ],
+      [
+       "Consolidate the Crown",
+       "Jan V"
+      ],
+      [
+       "Empower an authoritarian OZN government",
+       "Felicjan Sławoj Składkowski"
+      ],
+      [
+       "Appoint a constitutional government",
+       "Ignacy Mościcki"
+      ],
+      [
+       "Appoint a democratic government",
+       "Wincenty Witos"
+      ],
+      [
+       "Communist takeover",
+       "Wanda Wasilewska"
+      ],
+      [
+       "Nationalist takeover",
+       "Bolesław Piasecki"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "The following profiles describe alternative futures in the updated political branch. Mościcki and Składkowski are both represented through the non-aligned category, but they offer different relationships between the Crown, government and Sejm. Their shared game category does not make their constitutional programmes identical."
+    },
+    {
+     "t": "figure",
+     "src": "assets/commonwealth/political-tree.webp",
+     "alt": "Political focus tree",
+     "caption": "Political focus tree — six alternative routes"
+    }
+   ]
+  },
+  {
+   "id": "pl-4",
+   "title": "Royal authority and constitutional balance",
+   "blocks": [
+    {
+     "t": "note",
+     "text": "Campaign possibilities · These routes describe alternative developments after 1 January 1936."
+    },
+    {
+     "t": "p",
+     "text": "Both directions preserve the Jagiellonian monarchy. They differ over whether the Crown should direct the government or safeguard a constitutional settlement while ministers govern."
+    },
+    {
+     "t": "h",
+     "text": "Consolidate the Crown under Jan V"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/commonwealth/john-v.webp",
+     "flag": "assets/commonwealth/royal.webp",
+     "flagAlt": "Royal authority flag variant",
+     "eyebrow": "Royal authority · campaign path",
+     "name": "Jan V Jagiellończyk",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "The King’s supporters argue that the Commonwealth needs a stronger centre of authority to settle conflict between the ministries, Parliament and the constituent lands. Consolidating the Crown makes Jan V the active guarantor of the union and its political continuity. The royal programme in the focus material develops the Privy Council, royal commissioners and the loyalty of the officer corps."
+    },
+    {
+     "t": "p",
+     "text": "The royal material contains two contrasting settlements: the Jagiellonian Compromise preserves an elected Sejm and defines royal authority in law, while the Jagiellonian State places ministers under the Crown’s overriding authority and ends elections. These are prospective alternatives within the royal programme, not institutions already established on 1 January 1936."
+    },
+    {
+     "t": "h",
+     "text": "A constitutional government under Mościcki"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/commonwealth/moscicki.webp",
+     "flag": "assets/commonwealth/non-aligned.webp",
+     "flagAlt": "Constitutional balance flag variant",
+     "eyebrow": "Constitutional balance · campaign path",
+     "name": "Ignacy Mościcki",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "Mościcki leads the constitutionalist alternative. His cabinet remains responsible to the Sejm while Jan V acts as an impartial guardian of the constitution. The programme seeks a government of national defence, renewal of the federal compact and equal standing for the Commonwealth’s constituent nations."
+    },
+    {
+     "t": "p",
+     "text": "Its conclusion is the Jagiellonian Consensus: cooperation between Crown, Parliament and the federal nations. Mościcki’s modernising outlook belongs within that constitutional programme. The route is non-aligned in the game, but its emphasis is compromise and parliamentary ministerial responsibility rather than an authoritarian takeover."
+    }
+   ]
+  },
+  {
+   "id": "pl-5",
+   "title": "The OZN executive and parliamentary reform",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "An authoritarian OZN government under Składkowski"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/commonwealth/skladkowski.webp",
+     "flag": "assets/commonwealth/non-aligned.webp",
+     "flagAlt": "OZN executive flag variant",
+     "eyebrow": "OZN executive · campaign path",
+     "name": "Felicjan Sławoj Składkowski",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "The OZN route strengthens the executive around the serving prime minister. Składkowski promises order, administrative discipline and a unified chain of command. The programme curtails the Sejm, centralises administration and establishes a Commonwealth General Staff."
+    },
+    {
+     "t": "p",
+     "text": "The State Above Parties makes the OZN executive the durable centre of political authority. Jan V remains sovereign, but the Crown becomes a symbol of continuity rather than an independent director of government. Elections cease under Curtail the Sejm. This is distinct both from Mościcki’s constitutional cabinet and from active royal government under Jan V."
+    },
+    {
+     "t": "h",
+     "text": "Appoint a democratic government under Witos"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/commonwealth/witos.webp",
+     "flag": "assets/commonwealth/democratic.webp",
+     "flagAlt": "Parliamentary reform flag variant",
+     "eyebrow": "Parliamentary reform · campaign path",
+     "name": "Wincenty Witos",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "Witos seeks a ministry sustained by the elected Sejm, drawing support from agrarians, liberals and advocates of federal reform. The programme strengthens parliamentary confidence, constitutional guarantees for regional institutions and language rights, and equal civic standing across the Commonwealth."
+    },
+    {
+     "t": "p",
+     "text": "The current branch ends with a parliamentary monarchy: Jan V remains sovereign while elected ministries govern through the Sejm. A democratic government therefore need not abolish the dynasty."
+    }
+   ]
+  },
+  {
+   "id": "pl-6",
+   "title": "Communist and nationalist takeovers",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Communist takeover under Wasilewska"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/commonwealth/wasilewska.webp",
+     "flag": "assets/commonwealth/socialist.webp",
+     "flagAlt": "Socialist revolution flag variant",
+     "eyebrow": "Socialist revolution · campaign path",
+     "name": "Wanda Wasilewska",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "Wasilewska’s movement challenges the dynastic settlement through workers councils, socialist mobilisation and a general strike. Its manifesto calls for social ownership and political equality. The proclamation of a Socialist Commonwealth replaces the Crown’s authority with revolutionary government."
+    },
+    {
+     "t": "p",
+     "text": "The branch then divides. A federal settlement creates the Union of Socialist Republics of Poland–Lithuania, with constituent socialist republics and protected national institutions. Centralising the revolution instead creates the Polish-Lithuanian Socialist State, concentrating administration and economic planning in one centre. These alternatives differ in national autonomy as well as the organisation of state power."
+    },
+    {
+     "t": "h",
+     "text": "Nationalist takeover under Piasecki"
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/commonwealth/piasecki.webp",
+     "flag": "assets/commonwealth/nationalist.webp",
+     "flagAlt": "Nationalist takeover flag variant",
+     "eyebrow": "Nationalist takeover · campaign path",
+     "name": "Bolesław Piasecki",
+     "lines": []
+    },
+    {
+     "t": "p",
+     "text": "Piasecki and the ONR-Falanga reject the federal balance in favour of a centralised state guided by Polish nationalism. The movement breaks federal opposition, extends the authority of Warsaw and subordinates the Crown to its political programme. Its rise carries a direct conflict with the Commonwealth’s regional guarantees."
+    },
+    {
+     "t": "p",
+     "text": "In A Captive Crown, Jan V survives as a ceremonial sovereign without independent political authority, and the state takes the name National Commonwealth under the Crown. The Nationalist Coup instead deposes him, ends Jagiellonian rule and proclaims the National State of Poland–Lithuania. The generic Falangist State of Poland–Lithuania name belongs to the wider fascist display scheme; these two endpoints have their own specific names."
+    }
+   ]
+  },
+  {
+   "id": "pl-7",
+   "title": "Territory and cultural life",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The European realm"
+    },
+    {
+     "t": "p",
+     "text": "The Commonwealth combines the Polish heartland with Lithuania, Baltic possessions, Ruthenian lands and western acquisitions from Brandenburg, Prussia and Austria. Warsaw is the capital. Kraków retains a prominent cultural role through its Royal Academy, while the kingdom’s Baltic territories give it access to ports along a long northern coastline."
+    },
+    {
+     "t": "p",
+     "text": "The western possessions include Silesia, the Prussian region and Pomeranian territories. In the north and northeast, the kingdom holds Kaunas, Wilno, Žemaitija, Aukštaitija, Sūduva and Klaipėda, as well as Riga, Kurzeme and Zemgale. Its eastern holdings include Minsk, Vitebsk, Bobruysk and Mozyr; Volhynia and eastern Galicia include Wołyn, Lwów and Stanisławów."
+    },
+    {
+     "t": "p",
+     "text": "These regional descriptions do not imply that every historical province belongs to the kingdom. The 1936 map assigns Latgale and Vidzeme to the UBD, and Gomel to Russia. Ukraine is a separate neighbouring state. The Commonwealth’s Ruthenian lands must therefore be distinguished from the territory of that state."
+    },
+    {
+     "t": "h",
+     "text": "A shared political culture"
+    },
+    {
+     "t": "p",
+     "text": "The monarchy’s cultural identity draws strongly on Catholic tradition and the artistic inheritance of the Polish Renaissance and Baroque. A revival of these styles gives the kingdom a vocabulary of royal patronage, historic architecture and dynastic ceremony. Classical education is widely promoted, with Latin cultivated alongside Polish and Lithuanian."
+    },
+    {
+     "t": "p",
+     "text": "Religious freedom is guaranteed by the Pacta Conventa, even within a public culture in which Catholicism is dominant. The state’s motto, Pro Fide, Lege et Rege, joins faith, law and kingship in a single formula. Its national anthem is Mazurek Dąbrowskiego. Together, these symbols connect allegiance to the Crown with the legal and historical traditions of the Commonwealth."
+    },
+    {
+     "t": "h",
+     "text": "The flag and arms"
+    },
+    {
+     "t": "p",
+     "text": "The national flag consists of three horizontal bands, crimson, white and crimson. A crowned red shield occupies the centre. Its three fields display a crowned white eagle, a mounted knight bearing a raised sword, and a winged angel carrying a sword and shield. Gold outlines and the royal crown frame the composition."
+    },
+    {
+     "t": "p",
+     "text": "The eagle and mounted knight connect the design to the Polish and Lithuanian components of the kingdom. The angel forms the third component of the crowned shield. The flag is the confirmed state design; the precise historical meaning of its third figure remains to be developed."
+    },
+    {
+     "t": "h",
+     "text": "The economic setting"
+    },
+    {
+     "t": "p",
+     "text": "The Commonwealth’s economic strength is distributed unevenly. Its central and western industrial regions, Baltic connections and established chemical sector coexist with the development needs of the eastern lands. The starting national conditions represent this division through slower infrastructure construction, weaker production efficiency and a higher consumer-goods burden. Closing the gap is both an economic task and a test of the union’s political cohesion."
+    },
+    {
+     "t": "p",
+     "text": "The złoty, designated PLZ, is the national currency. Industry already supplies infantry weapons, support equipment, trucks, light tanks, aircraft and naval construction. A developed cipher bureau and chemical industry are national assets, while distant colonial commitments add demands for supply and fuel."
+    }
+   ]
+  },
+  {
+   "id": "pl-8",
+   "title": "Economic development and the common market",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The economic branch addresses integration across an unequally developed Commonwealth. Its projects describe possible programmes after 1 January 1936, not completed industrial assets at the opening date."
+    },
+    {
+     "t": "h",
+     "text": "Industry and eastern development"
+    },
+    {
+     "t": "p",
+     "text": "Revive the Polish Economy opens a programme followed by A Commonwealth Divided by Development. Two complementary strands then develop. The industrial strand strengthens the Central Region, expands military industry, develops Gdańsk and Prussia, and enlarges the resource base through Katowice Mines and Baltic Steel. The eastern strand promotes infrastructure and civilian industry through Develop the Eastern Commonwealth, Revitalize Ruthenia and Lithuanian and Belarusian Infrastructure."
+    },
+    {
+     "t": "p",
+     "text": "Investment in the Ukrainian Borderlands links the eastern projects within Commonwealth territory; it does not imply the annexation of the separate Ukrainian state."
+    },
+    {
+     "t": "h",
+     "text": "Railways and market integration"
+    },
+    {
+     "t": "p",
+     "text": "Warsaw Main Railway Station strengthens the capital’s connections with Kraków, Lublin, Gdańsk and Wilno. Fill the Railway Gaps brings the territorial programmes together, followed by Integrate the Commonwealth Market. The National Defence Fund then supports preparations for national defence."
+    },
+    {
+     "t": "p",
+     "text": "Market integration requires progress in both regional strands and the transport connections between them. Expansion in the established industrial regions alone does not complete the programme."
+    },
+    {
+     "t": "h",
+     "text": "Chemicals and fuel security"
+    },
+    {
+     "t": "p",
+     "text": "A parallel programme expands the chemical sector, pursues synthetic independence and builds state fuel reserves. It strengthens domestic refining and fuel resilience without establishing complete freedom from fuel imports."
+    },
+    {
+     "t": "h",
+     "text": "Three alternative settlements"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Final economic direction",
+       "Emphasis"
+      ],
+      [
+       "Integrated Commonwealth Economy",
+       "Common-market efficiency and infrastructure, with a reduced consumer-goods burden."
+      ],
+      [
+       "Arsenal of Eastern Europe",
+       "Arms production and military industrial expansion, with a greater civilian economic burden."
+      ],
+      [
+       "Planned Federal Development",
+       "Civilian industry and infrastructure through coordinated investment, at an administrative and political cost."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "These mutually exclusive conclusions each remove Two Commonwealth Economies. None is restricted to a particular ideology, including Planned Federal Development."
+    },
+    {
+     "t": "figure",
+     "src": "assets/commonwealth/economic-tree.webp",
+     "alt": "Economic focus tree",
+     "caption": "Economic focus tree — development and market integration"
+    }
+   ]
+  },
+  {
+   "id": "pl-9",
+   "title": "Foreign relations and overseas rule",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "The League of Kings"
+    },
+    {
+     "t": "p",
+     "text": "Poland–Lithuania is a founding member of the League of Kings. Its international alignment includes France, Russia and the Kingdom of America. This association gives the Commonwealth a diplomatic position extending beyond its immediate neighbours and connects the Jagiellonian monarchy with other royal states."
+    },
+    {
+     "t": "p",
+     "text": "Relations with Russia include a long record of military cooperation. Russian assistance helps secure Silesia in the 1820s, and the two countries fight on the same side in the Great War. France is another major partner, with the Entente victory forming part of the shared background to their contemporary relationship."
+    },
+    {
+     "t": "h",
+     "text": "Rivals and strategic interests"
+    },
+    {
+     "t": "p",
+     "text": "Germany and Fascist Italy are identified as rivals. Germany’s territorial losses and its political radicalisation give the Commonwealth’s western position particular importance. The history of conflict with Brandenburg and the later German state connects present security concerns with the wars that created the kingdom’s western frontier."
+    },
+    {
+     "t": "p",
+     "text": "Britain’s place in Commonwealth diplomacy is more complex. The two states fought together in the Great War, yet their overseas interests create strategic rivalry in Africa. Portugal is likewise a colonial rival. Wartime cooperation therefore coexists with competition over influence and access overseas."
+    },
+    {
+     "t": "h",
+     "text": "Kenya"
+    },
+    {
+     "t": "p",
+     "text": "The Berlin Conference of 1884–1885 recognised Polish East Africa, from the Mombasa coast to the eastern shore of Lake Victoria. Zanzibar retained sovereignty over the coastal strip while granting customs and administrative rights. Britain retained Uganda and commercial transit through Mombasa."
+    },
+    {
+     "t": "p",
+     "text": "The railway reached Kisumu in 1901, and Nairobi became the seat of government in 1907. A separate agreement with Zanzibar transferred sovereignty over the leased coast in 1920 and preserved local Muslim courts’ jurisdiction over personal and family matters."
+    },
+    {
+     "t": "p",
+     "text": "On 1 January 1936, Aleksander Czartoryski-Młynarski heads the Crown Colony from Nairobi under King Jan V. African associations press for land restitution and elected representation. Garissa and Jubaland are northeastern frontier districts, with Kismayo serving as Jubaland’s port. Warsaw declined to cede Jubaland to Italy in 1925."
+    },
+    {
+     "t": "h",
+     "text": "Madagascar"
+    },
+    {
+     "t": "p",
+     "text": "The Commonwealth fought a series of wars against the Merina kingdom between 1883 and 1896. They ended with the annexation of Madagascar as a Crown Colony in 1896, and Queen Ranavalona III was deposed in 1897."
+    },
+    {
+     "t": "p",
+     "text": "The Menalamba resistance continued after annexation. Warsaw recognised French control of the Comoros and Mayotte, and merchants based in Réunion kept access to Malagasy ports."
+    },
+    {
+     "t": "p",
+     "text": "On 1 January 1936, Maria Helena Ogińska-Radziwiłł heads the Crown Colony from Antananarivo under King Jan V. Malagasy municipal delegates link talks on expanding the Antsiranana naval station to a share of customs revenue and an end to compulsory labour on public works."
+    },
+    {
+     "t": "h",
+     "text": "Liberia"
+    },
+    {
+     "t": "p",
+     "text": "Between 1930 and 1934, Liberia faced an international forced-labour inquiry and a dispute over its Firestone-backed debt. President Edwin Barclay sought a Commonwealth guarantee while negotiations over League of Nations assistance stalled."
+    },
+    {
+     "t": "p",
+     "text": "Under the 1935 Treaty of Monrovia, the Commonwealth guarantees Liberia’s refinanced loan and assumes responsibility for external defence. Liberia grants limited port access, consults Warsaw on defence treaties and accepts independent reporting on labour reforms. The Federal Kingdom of America backs the settlement after Barclay preserves Firestone’s commercial concession."
+    },
+    {
+     "t": "p",
+     "text": "Liberia retains its presidency, legislature, courts and flag. Edwin Barclay governs from Monrovia in January 1936."
+    }
+   ]
+  },
+  {
+   "id": "pl-10",
+   "title": "The army and territorial defence",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The land forces comprise 73 deployed formations in the opening order of battle: 44 divisions, 27 brigades and two armoured groups. The force is predominantly infantry, with cavalry, mountain troops, Royal Guards and a small motorised and armoured component. The regular infantry division has nine infantry battalions with reconnaissance and artillery support."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Formation type",
+       "Number"
+      ],
+      [
+       "Regular infantry divisions",
+       "40"
+      ],
+      [
+       "Mountain divisions",
+       "2"
+      ],
+      [
+       "Royal Guard divisions",
+       "2"
+      ],
+      [
+       "Mountain brigades",
+       "3"
+      ],
+      [
+       "Cavalry brigades",
+       "8"
+      ],
+      [
+       "Motorised brigades",
+       "2"
+      ],
+      [
+       "Armoured groups",
+       "2"
+      ],
+      [
+       "Border and coastal defence brigades",
+       "9"
+      ],
+      [
+       "Colonial and protectorate brigades",
+       "5"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Military districts and regional formations"
+    },
+    {
+     "t": "p",
+     "text": "The territorial organisation is built around six military districts: Warsaw, Wilno, Kraków, Lwów, Poznań and Gdańsk. Named Lithuanian, Samogitian, Livonian and Riga formations serve alongside units associated with Volhynia, Podolia and Galicia. Their titles give the army a visible regional character without establishing separate national armies or recruitment laws."
+    },
+    {
+     "t": "p",
+     "text": "Two Royal Guard divisions are stationed at Warsaw and Wilno. The Korpus Ochrony Pogranicza provides eight border brigades, with a further coastal defence formation at Gdańsk. Overseas forces comprise two Kenyan brigades, two Malagasy brigades and the Liberian Protectorate Brigade."
+    },
+    {
+     "t": "h",
+     "text": "Doctrine and modernisation"
+    },
+    {
+     "t": "p",
+     "text": "The army begins with an emphasis on prepared operations and coordinated battle planning. Motorisation is concentrated in the Warsaw and Kraków brigades, while the Warsaw and Silesian armoured groups provide a limited armoured striking force. The equipment programme includes the TKS tankette and twin-turret and single-turret 7TP variants. The single-turret 7TP and trucks have active starting production orders."
+    },
+    {
+     "t": "p",
+     "text": "Readiness is uneven. The Royal Guards begin with higher equipment priority and full equipment factors, while border and overseas units have lower equipment factors. These settings support an account of a large army balancing elite and specialist forces against extensive territorial obligations; they do not establish a precise total of soldiers or tanks."
+    }
+   ]
+  },
+  {
+   "id": "pl-11",
+   "title": "Air and naval forces",
+   "blocks": [
+    {
+     "t": "h",
+     "text": "Air forces"
+    },
+    {
+     "t": "p",
+     "text": "The opening air deployment contains 306 aircraft. Territorial aviation districts cover Warsaw, Poznań, Kraków and Lithuania, with the Lithuanian district centred on Kaunas. Specialist commands support ground attack from Lublin, maritime aviation from Gdańsk and colonial duties from Nairobi and Madagascar."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Aircraft type",
+       "Deployed aircraft"
+      ],
+      [
+       "PZL P.11",
+       "84"
+      ],
+      [
+       "PZL P.24",
+       "60"
+      ],
+      [
+       "ANBO VIII",
+       "36"
+      ],
+      [
+       "ANBO IV",
+       "12"
+      ],
+      [
+       "PZL P.23 Karaś",
+       "72"
+      ],
+      [
+       "Lublin R-XX",
+       "18"
+      ],
+      [
+       "Lublin R-XIII",
+       "24"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "text": "The force combines PZL and ANBO aircraft, giving both Polish and Lithuanian aviation traditions a place in its equipment. The P.11 and ANBO IV are older types marked obsolete for production, while P.24 fighters and P.23 Karaś ground-attack aircraft have active production orders. The R-XX equips maritime aviation; R-XIII aircraft serve in the two Indian Ocean colonies."
+    },
+    {
+     "t": "h",
+     "text": "The Baltic fleet and Indian Ocean station"
+    },
+    {
+     "t": "p",
+     "text": "Sixteen warships are commissioned at the opening date. The main fleet at Gdańsk has thirteen: the Mazury-class heavy cruiser ORP Warszawa, flagship and pride of the fleet; the Mazowsze-class light cruisers ORP Kraków, ORP Wilno and ORP Lwów; two Wicher-class destroyers; four Jaskółka-class torpedo boats; and three Wilk-class submarines."
+    },
+    {
+     "t": "p",
+     "text": "The Indian Ocean station, based at Madagascar, has three ships: the Jaskółka-class escorts ORP Jaskółka and ORP Rybitwa, and the submarine ORP Sokół. This is a modest overseas force relative to the Crown’s colonial commitments. The country begins with a convoy pool represented by 30 in-game convoy units."
+    },
+    {
+     "t": "h",
+     "text": "Naval construction"
+    },
+    {
+     "t": "p",
+     "text": "Two Grom-class destroyers, Grom and Błyskawica, and two Orzeł-class submarines, Orzeł and Sęp, are ordered in the starting production programme. These ships are under construction and are not included in the sixteen commissioned warships."
+    }
+   ]
+  },
+  {
+   "id": "pl-12",
+   "title": "Dynastic and ministerial register",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Reigns are given as established in the Polish historical documents. The register ends on 1 January 1936; an open reign denotes the incumbent at that date."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Sovereign",
+       "Reign"
+      ],
+      [
+       "Stefan I",
+       "1572–1610"
+      ],
+      [
+       "Stefan II",
+       "1610–1650"
+      ],
+      [
+       "Stefan III",
+       "1650–1685"
+      ],
+      [
+       "Sigismund III",
+       "1685–1730"
+      ],
+      [
+       "Ladislaus IV",
+       "1730–1755"
+      ],
+      [
+       "John II",
+       "1755–1770"
+      ],
+      [
+       "Michael I",
+       "1770–1790"
+      ],
+      [
+       "Michael II",
+       "1790–1821"
+      ],
+      [
+       "John III",
+       "1821–1850"
+      ],
+      [
+       "John IV",
+       "1850–1880"
+      ],
+      [
+       "Michael III",
+       "1880–1910"
+      ],
+      [
+       "Jan V",
+       "1910–incumbent"
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Recent prime ministers"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Prime minister",
+       "Term in the chronology"
+      ],
+      [
+       "Roman Dmowski",
+       "1905–1912"
+      ],
+      [
+       "Ignacy Daszyński",
+       "1912–1915"
+      ],
+      [
+       "Józef Piłsudski",
+       "1915–1919"
+      ],
+      [
+       "Jędrzej Moraczewski",
+       "1919–1920"
+      ],
+      [
+       "Władysław Grabski",
+       "1920–1925"
+      ],
+      [
+       "Ignacy Paderewski",
+       "1925–1928"
+      ],
+      [
+       "Kazimierz Bartel",
+       "1928–1932"
+      ],
+      [
+       "Janusz Jędrzejewicz",
+       "1932–October 1935"
+      ],
+      [
+       "Felicjan Sławoj Składkowski",
+       "October 1935–incumbent"
+      ]
+     ]
+    },
+    {
+     "t": "caption",
+     "text": "Składkowski’s appointment in October 1935 supersedes the older chronology’s 1936 transition. The last election was held on 8 September 1935."
+    }
+   ]
+  }
+ ],
+ "intro": "The Kingdom of Poland–Lithuania, commonly called the Commonwealth, is a parliamentary constitutional monarchy ruled by the Jagiellonian dynasty. From Warsaw, its government administers a European realm stretching from the Oder–Neisse frontier through Lithuania and the Ruthenian provinces, together with Crown Colonies in East Africa and the Indian Ocean and a protectorate in West Africa. A victor of the Great War and a founding member of the League of Kings, it enters 1936 as both a continental power and an overseas monarchy."
+}

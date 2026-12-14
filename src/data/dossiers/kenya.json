@@ -1,0 +1,24 @@
+{
+ "short": true,
+ "intro": "Kenya is a Polish–Lithuanian Crown Colony in East Africa, governed from Nairobi in the name of King Jan V.",
+ "sections": [
+  {
+   "id": "origins",
+   "title": "Origins and administration",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The Berlin Conference of 1884–1885 recognised Polish East Africa, from the Mombasa coast to the eastern shore of Lake Victoria. Zanzibar retained sovereignty over the coastal strip while granting customs and administrative rights. Britain retained Uganda and commercial transit through Mombasa."
+    },
+    {
+     "t": "p",
+     "text": "The railway reached Kisumu in 1901, and Nairobi became the seat of government in 1907. A separate agreement with Zanzibar transferred sovereignty over the leased coast in 1920 and preserved local Muslim courts’ jurisdiction over personal and family matters."
+    },
+    {
+     "t": "p",
+     "text": "On 1 January 1936, Aleksander Czartoryski-Młynarski heads the Crown Colony from Nairobi under King Jan V. African associations press for land restitution and elected representation. Garissa and Jubaland are northeastern frontier districts, with Kismayo serving as Jubaland’s port. Warsaw declined to cede Jubaland to Italy in 1925."
+    }
+   ]
+  }
+ ]
+}

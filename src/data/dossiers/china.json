@@ -1,0 +1,200 @@
+{
+ "eyebrow": "Asia & Pacific · 1 January 1936",
+ "title": "Republic of China",
+ "native": [
+  {
+   "text": "Nominal unity, contested authority",
+   "lang": "en"
+  }
+ ],
+ "flag": {
+  "src": "assets/china/neutrality.webp",
+  "alt": "Red flag with a white sun in a blue canton",
+  "caption": "Flag of China at the 1936 opening"
+ },
+ "opening": [
+  {
+   "src": "assets/china/chiang.webp",
+   "name": "Chiang Kai-shek",
+   "role": "Head of government · Kuomintang"
+  },
+  {
+   "src": "assets/china/lin.webp",
+   "name": "Lin Sen",
+   "role": "Head of state · Kuomintang"
+  }
+ ],
+ "facts": [
+  [
+   "Capital",
+   "Nanjing"
+  ],
+  [
+   "Country tag",
+   "CHI"
+  ],
+  [
+   "Government",
+   "Republic under Kuomintang tutelage"
+  ],
+  [
+   "Head of state",
+   "Lin Sen"
+  ],
+  [
+   "Head of government",
+   "Chiang Kai-shek"
+  ]
+ ],
+ "sections": [
+  {
+   "id": "chi-territory",
+   "title": "Territorial situation",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Tibet has been independent since 1912. Following the 1931 invasion, Manchukuo is a Japanese puppet under Puyi. Mengkukuo, which includes Suiyuan, is a Mongol-led Japanese puppet. The DOI map also places East Hebei under Japan."
+    }
+   ]
+  },
+  {
+   "id": "chi-politics",
+   "title": "Political paths",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The struggle over national integration can preserve Kuomintang rule, produce a constitutional settlement, bring a communist or authoritarian takeover, or restore imperial government."
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/china/chiang.webp",
+     "flag": "assets/china/neutrality.webp",
+     "flagAlt": "Red flag with a white sun in a blue canton",
+     "eyebrow": "Non-aligned · 1936 start",
+     "name": "Chiang Kai-shek",
+     "lines": [
+      "China",
+      "Kuomintang",
+      "Head of government and non-aligned path leader."
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/china/hu.webp",
+     "flag": "assets/china/democratic.webp",
+     "flagAlt": "Five horizontal bands of red, yellow, blue, white and black",
+     "eyebrow": "Democratic",
+     "name": "Hu Hanmin",
+     "lines": [
+      "Republic of China",
+      "CDL · China Democratic League",
+      "Constitutional civilian government."
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/china/zhang.webp",
+     "flag": "assets/china/communism.webp",
+     "flagAlt": "Red flag with a star, blue cogwheel and gold wheat emblem",
+     "eyebrow": "Communist",
+     "name": "Zhang Guotao",
+     "lines": [
+      "Chinese People’s Republic",
+      "CPC · Communist Party of China",
+      "Revolutionary national leadership."
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/china/wang.webp",
+     "flag": "assets/china/fascism.webp",
+     "flagAlt": "White sun on a blue field",
+     "eyebrow": "Fascist",
+     "name": "Wang Jingwei",
+     "lines": [
+      "Reorganized Nationalist China",
+      "BSS · Blue Shirt Society",
+      "Centralized Nationalist reorganisation."
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/china/pujie.webp",
+     "flag": "assets/china/monarchist.webp",
+     "flagAlt": "Five-colour flag with a red saltire and a dragon and phoenix emblem",
+     "eyebrow": "Monarchist",
+     "name": "Aisin-Gioro Pujie",
+     "lines": [
+      "Empire of China",
+      "Qīnggōng",
+      "Candidate for imperial restoration."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chi-authority",
+   "title": "Authority and integration",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Provincial leaders acknowledge the republic while retaining influence over military appointments, taxation and recruitment. Communist clandestine committees and rural strongholds remain inside Chinese territory. A political crisis could turn those networks into an open rebellion."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Leader",
+       "Programme",
+       "Internal struggle"
+      ],
+      [
+       "Chiang Kai-shek",
+       "Complete national integration through Kuomintang tutelage, military reform and central administration.",
+       "Decide how far to accommodate provincial commanders while pursuing the communists."
+      ],
+      [
+       "Hu Hanmin",
+       "End indefinite tutelage through a constitution, civilian government and negotiated provincial integration.",
+       "Build a parliamentary coalition capable of controlling the army."
+      ],
+      [
+       "Zhang Guotao",
+       "Unite communist organisations and regional revolutionary armies under a national party leadership.",
+       "Resolve disputes over military command, agrarian policy and revolutionary strategy."
+      ],
+      [
+       "Wang Jingwei",
+       "Reorganize the Nationalist movement into a centralized authoritarian state with mass political mobilisation.",
+       "Displace Chiang’s military network and subordinate competing Nationalist factions."
+      ],
+      [
+       "Aisin-Gioro Pujie",
+       "Restore imperial government through court loyalists, conservative officials and military patrons.",
+       "Determine the emperor’s authority within the restoration coalition. Puyi’s rule in Manchukuo raises a dynastic and territorial question."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chi-development",
+   "title": "Campaign development",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "An early China Democratic League coalition led by Hu Hanmin brings together constitutionalist Nationalists, civilian reformers and provincial representatives."
+    },
+    {
+     "t": "p",
+     "text": "Wang’s Blue Shirt route requires a factional rupture: radical officers leave Chiang after a failed centralisation campaign and accept Wang as their civilian leader."
+    },
+    {
+     "t": "caption",
+     "text": "Portraits are artistic reconstructions for 1936."
+    }
+   ]
+  }
+ ],
+ "intro": "The Republic of China begins 1936 with its capital at Nanjing. Lin Sen is head of state and Chiang Kai-shek heads the government under Kuomintang tutelage. The government still depends on bargains with provincial commanders, while regional military networks, rival Nationalist factions and communist underground organisations compete over how national authority is exercised."
+}

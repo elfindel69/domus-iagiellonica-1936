@@ -1,0 +1,325 @@
+{
+ "eyebrow": "Europe · 1 January 1936",
+ "title": "United Baltic Duchy",
+ "native": [
+  {
+   "text": "Vereinigtes Baltisches Herzogtum",
+   "lang": "de"
+  },
+  {
+   "text": "Apvienotā Baltijas Hercogiste",
+   "lang": "lv"
+  },
+  {
+   "text": "Ühendatud Balti Hertsogiriik",
+   "lang": "et"
+  }
+ ],
+ "flag": {
+  "src": "assets/ubd/neutrality.webp",
+  "alt": "Black Nordic cross on white",
+  "caption": "State flag of the United Baltic Duchy"
+ },
+ "opening": [
+  {
+   "src": "assets/ubd/karl.webp",
+   "name": "Karl I Gero von Urach",
+   "role": "Grand Duke since 1928"
+  },
+  {
+   "src": "assets/ubd/ulmanis.webp",
+   "name": "Kārlis Ulmanis",
+   "role": "Prime minister since 1935"
+  }
+ ],
+ "facts": [
+  [
+   "Capital",
+   "Tallinn"
+  ],
+  [
+   "Country tag",
+   "UBD"
+  ],
+  [
+   "Government",
+   "Constitutional monarchy"
+  ],
+  [
+   "Head of state",
+   "Karl I Gero"
+  ],
+  [
+   "Head of government",
+   "Kārlis Ulmanis"
+  ],
+  [
+   "Legislature",
+   "Unicameral State Assembly (Staatsversammlung)"
+  ],
+  [
+   "Currency",
+   "Baltic Crown (Krone Baltica)"
+  ],
+  [
+   "Anthem",
+   "Baltische Hymne"
+  ],
+  [
+   "Motto",
+   "Concordia ex Diversitate (“Unity Through Diversity”)"
+  ]
+ ],
+ "sections": [
+  {
+   "id": "ubd-foundation",
+   "title": "Foundation and succession",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Year",
+       "Event"
+      ],
+      [
+       "1920",
+       "The Baltic territories break away from the Polish–Lithuanian Commonwealth and Russia."
+      ],
+      [
+       "1921",
+       "The Treaty of Tallinn recognises Baltic independence."
+      ],
+      [
+       "1922",
+       "The duchy adopts its constitution and elects Wilhelm of Urach as Grand Duke Wilhelm I."
+      ],
+      [
+       "1928",
+       "Wilhelm I dies and Karl I Gero succeeds him."
+      ]
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Prime ministers"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Term",
+       "Prime minister"
+      ],
+      [
+       "1922–1925",
+       "Konstantin Päts"
+      ],
+      [
+       "1925–1930",
+       "Jaan Teemant"
+      ],
+      [
+       "1930–1935",
+       "Jaan Tõnisson"
+      ],
+      [
+       "1935–present",
+       "Kārlis Ulmanis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ubd-government",
+   "title": "Domestic and foreign affairs",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "German is the court language. Estonian and Latvian have co-official status in regional assemblies. The population is predominantly Lutheran, with Orthodox and Catholic minorities. The court’s Tag der Völker holiday celebrates the three communities’ shared stake in the duchy."
+    },
+    {
+     "t": "p",
+     "text": "Ulmanis faces opposition from the banned Baltic Socialist League, the underground Estonian Independence Front, and German ultranationalists aligned with Berlin."
+    },
+    {
+     "t": "p",
+     "text": "The duchy maintains a neutral foreign policy and holds defence agreements with Germany, Poland, and the Russian Empire. It attends League of Kings summits as an observer."
+    }
+   ]
+  },
+  {
+   "id": "ubd-politics",
+   "title": "Political paths",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "Karl I Gero is the starting monarchist leader in the game. Ulmanis heads the starting government in the lore and leads the non-aligned path. Both paths retain the ducal name."
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/ubd/meierovics.webp",
+     "flag": "assets/ubd/democratic.webp",
+     "flagAlt": "Blue over white with a red lion on a gold shield framed by green branches near the hoist",
+     "eyebrow": "Democratic",
+     "name": "Zigfrīds Anna Meierovics",
+     "lines": [
+      "BDA · Baltic Democratic Alliance",
+      "Baltic Federal Republic"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/ubd/anvelt.webp",
+     "flag": "assets/ubd/communism.webp",
+     "flagAlt": "White over blue with a shield inside a golden wheat wreath tied with red ribbons and topped by a red star",
+     "eyebrow": "Communist",
+     "name": "Jaan Anvelt",
+     "lines": [
+      "BCP · Baltic Communist Party",
+      "Baltic Socialist Republic"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/ubd/sirk.webp",
+     "flag": "assets/ubd/fascism.webp",
+     "flagAlt": "Black and white flag with two white vertical bars on a black centre",
+     "eyebrow": "Fascist",
+     "name": "Artur Sirk",
+     "lines": [
+      "BLV · Baltic League of Veterans",
+      "Livonian National State"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/ubd/ulmanis.webp",
+     "flag": "assets/ubd/neutrality.webp",
+     "flagAlt": "Black Nordic cross on white",
+     "eyebrow": "Non-aligned",
+     "name": "Kārlis Ulmanis, prime minister",
+     "lines": [
+      "BAU · Baltic Agrarian Union",
+      "United Baltic Duchy"
+     ]
+    },
+    {
+     "t": "profile",
+     "portrait": "assets/ubd/karl.webp",
+     "flag": "assets/ubd/monarchist.webp",
+     "flagAlt": "Black Nordic cross on white with a crowned quartered shield supported by two golden lions",
+     "eyebrow": "Monarchist",
+     "name": "Karl I Gero von Urach, head of state",
+     "lines": [
+      "House of Urach",
+      "United Baltic Duchy"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Starting political support"
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Monarchist",
+       "Democratic",
+       "Fascist",
+       "Non-aligned",
+       "Communist"
+      ],
+      [
+       "55%",
+       "18%",
+       "15%",
+       "10%",
+       "2%"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ubd-territory",
+   "title": "Territory",
+   "blocks": [
+    {
+     "t": "p",
+     "text": "The duchy’s territory includes the northern Baltic coast, the island of Saaremaa, and the inland regions of Vidzeme and Latgale."
+    },
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Region",
+       "Notes"
+      ],
+      [
+       "Harju",
+       "Capital region around Tallinn, with strong Baltic German and Estonian elites."
+      ],
+      [
+       "Virumaa",
+       "Industrial corridor with an Orthodox minority."
+      ],
+      [
+       "Tartu",
+       "University centre and a hub of Estonian nationalist politics."
+      ],
+      [
+       "Pärnu",
+       "Coastal trading region with Baltic German merchant families."
+      ],
+      [
+       "Saaremaa",
+       "Strategic island and home of the summer court at Kuressaare."
+      ],
+      [
+       "Vidzeme",
+       "Historic Livonian territory with joint Latvian and German administration."
+      ],
+      [
+       "Latgale",
+       "Centre of Catholic life with Latvian and Polish influences."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ubd-setup",
+   "title": "HOI4 starting setup",
+   "blocks": [
+    {
+     "t": "table",
+     "rows": [
+      [
+       "Area",
+       "1 January 1936"
+      ],
+      [
+       "Army",
+       "Three under-equipped infantry divisions and six under-equipped cavalry formations."
+      ],
+      [
+       "Air force",
+       "18 Hawker Fury fighters in the By Blood Alone setup."
+      ],
+      [
+       "Navy",
+       "15 convoys. Two submarines are noted for 1937 in the land order of battle."
+      ],
+      [
+       "Laws and research",
+       "Limited Conscription, Partial Mobilisation, and three research slots."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "intro": "From Tallinn, Grand Duke Karl I Gero and Prime Minister Kārlis Ulmanis govern a constitutional monarchy founded on cooperation among Baltic Germans, Estonians, and Latvians. In January 1936, Ulmanis governs by decree with royal assent, while the Crown promotes a shared Baltic identity."
+}
