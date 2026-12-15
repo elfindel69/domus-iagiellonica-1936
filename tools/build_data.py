@@ -274,7 +274,7 @@ roster = []
 for r in dt['roster']:
     if r['asset'] == 'monarchist':
         r = dict(r, leader='Umberto II (in exile)')
-        portrait = None
+        portrait = a('umberto-ii.webp')
     else:
         portrait = a(r['asset'] + '-portrait.webp')
     roster.append(prof(portrait, a(r['asset'] + '.webp'), r['alt'], r['path'], r['leader'], [r['country'], r['party']]))

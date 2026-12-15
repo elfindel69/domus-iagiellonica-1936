@@ -99,7 +99,7 @@
     },
     {
      "t": "profile",
-     "portrait": null,
+     "portrait": "assets/italy/umberto-ii.webp",
      "flag": "assets/italy/monarchist.webp",
      "flagAlt": "Italian tricolour bearing the crowned Savoy shield with a white cross",
      "eyebrow": "Monarchist",
